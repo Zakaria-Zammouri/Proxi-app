@@ -32,13 +32,10 @@ export default function LoginScreen() {
 
     setLoading(true);
 
-    // Authentification temporaire : à connecter au backend.
+    // Connexion locale (mock) : accès direct à l'espace client.
     setTimeout(() => {
       setLoading(false);
-      Alert.alert(
-        "Interface prête",
-        "L'interface de connexion est fonctionnelle. L'authentification backend reste à intégrer."
-      );
+      router.replace("/client");
     }, 500);
   };
 
