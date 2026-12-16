@@ -94,16 +94,16 @@ export default function SignupScreen() {
 
     setLoading(true);
 
-    // Inscription temporaire : à connecter au backend.
+    // Inscription locale (mock) : accès direct à l'espace client.
     setLoading(false);
 
     Alert.alert(
       "Formulaire validé",
-      `Votre formulaire ${role.toLowerCase()} est prêt. La création réelle du compte sera disponible après l'intégration du backend.`,
+      `Votre espace ${role.toLowerCase()} est prêt.`,
       [
         {
           text: "Continuer",
-          onPress: () => router.replace("/login"),
+          onPress: () => router.replace("/client"),
         },
       ]
     );
