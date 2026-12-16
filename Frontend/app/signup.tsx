@@ -16,37 +16,11 @@ import {
   Mail,
   Phone,
   LockKeyhole,
-  ShoppingBag,
-  Store,
-  Bike,
   Check,
 } from "lucide-react-native";
 import { COLORS, RADIUS, SPACING } from "@/lib/theme";
 import { ProxiButton, ProxiInput } from "@/components/proxi";
-
-type UserRole = "Client" | "Commerçant" | "Livreur";
-
-const ROLES: {
-  value: UserRole;
-  description: string;
-  icon: typeof ShoppingBag;
-}[] = [
-  {
-    value: "Client",
-    description: "Je souhaite commander",
-    icon: ShoppingBag,
-  },
-  {
-    value: "Commerçant",
-    description: "Je souhaite vendre",
-    icon: Store,
-  },
-  {
-    value: "Livreur",
-    description: "Je souhaite livrer",
-    icon: Bike,
-  },
-];
+import { ROLES, ROLE_ROUTES, type UserRole } from "@/features/auth/roles";
 
 export default function SignupScreen() {
   const [nom, setNom] = useState("");
@@ -94,7 +68,7 @@ export default function SignupScreen() {
 
     setLoading(true);
 
-    // Inscription locale (mock) : accès direct à l'espace client.
+    // Inscription locale (mock) : chaque rôle ouvre son propre espace.
     setLoading(false);
 
     Alert.alert(
@@ -103,7 +77,7 @@ export default function SignupScreen() {
       [
         {
           text: "Continuer",
-          onPress: () => router.replace("/client"),
+          onPress: () => router.replace(ROLE_ROUTES[role]),
         },
       ]
     );

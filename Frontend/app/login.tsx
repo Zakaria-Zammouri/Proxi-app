@@ -13,10 +13,12 @@ import {
 import { ArrowLeft, Mail, LockKeyhole, ShoppingBag } from "lucide-react-native";
 import { COLORS, RADIUS, SPACING } from "@/lib/theme";
 import { ProxiButton, ProxiInput } from "@/components/proxi";
+import { ROLES, ROLE_ROUTES, type UserRole } from "@/features/auth/roles";
 
 export default function LoginScreen() {
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
+  const [role, setRole] = useState<UserRole>("Client");
   const [loading, setLoading] = useState(false);
 
   const handleLogin = () => {
@@ -32,10 +34,10 @@ export default function LoginScreen() {
 
     setLoading(true);
 
-    // Connexion locale (mock) : accès direct à l'espace client.
+    // Connexion locale (mock) : chaque rôle ouvre son propre espace.
     setTimeout(() => {
       setLoading(false);
-      router.replace("/client");
+      router.replace(ROLE_ROUTES[role]);
     }, 500);
   };
 
@@ -62,6 +64,37 @@ export default function LoginScreen() {
         <Text style={styles.subtitle}>
           Connectez-vous pour retrouver votre espace Proxi.
         </Text>
+
+        <Text style={styles.roleTitle}>Je me connecte en tant que</Text>
+
+        <View style={styles.roles}>
+          {ROLES.map((item) => {
+            const Icon = item.icon;
+            const selected = role === item.value;
+
+            return (
+              <Pressable
+                key={item.value}
+                onPress={() => setRole(item.value)}
+                style={[styles.roleCard, selected && styles.roleCardSelected]}
+                accessibilityRole="radio"
+                accessibilityState={{ selected }}
+              >
+                <Icon
+                  size={19}
+                  color={
+                    selected ? COLORS.brand.primary : COLORS.text.secondary
+                  }
+                />
+                <Text
+                  style={[styles.roleName, selected && styles.roleNameSelected]}
+                >
+                  {item.value}
+                </Text>
+              </Pressable>
+            );
+          })}
+        </View>
 
         <View style={styles.form}>
           <ProxiInput
@@ -176,7 +209,43 @@ const styles = StyleSheet.create({
   },
   form: {
     gap: 21,
-    marginTop: 38,
+    marginTop: 28,
+  },
+  roleTitle: {
+    color: COLORS.text.primary,
+    fontSize: 15,
+    fontWeight: "800",
+    marginTop: 32,
+    marginBottom: 13,
+  },
+  roles: {
+    flexDirection: "row",
+    gap: 9,
+  },
+  roleCard: {
+    flex: 1,
+    alignItems: "center",
+    justifyContent: "center",
+    gap: 7,
+    paddingVertical: 14,
+    paddingHorizontal: 6,
+    borderRadius: 16,
+    borderWidth: 1,
+    borderColor: COLORS.border.light,
+    backgroundColor: COLORS.surface.light,
+  },
+  roleCardSelected: {
+    borderColor: COLORS.brand.primary,
+    backgroundColor: COLORS.brand.primaryLight,
+  },
+  roleName: {
+    color: COLORS.text.secondary,
+    fontSize: 11,
+    fontWeight: "700",
+    textAlign: "center",
+  },
+  roleNameSelected: {
+    color: COLORS.brand.primary,
   },
   forgotButton: {
     alignSelf: "flex-end",
