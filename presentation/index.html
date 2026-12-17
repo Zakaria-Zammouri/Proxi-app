@@ -1,0 +1,704 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Proxi App × Scrum — Présentation projet</title>
+  <meta name="description" content="Présentation Scrum du projet mobile Proxi App : vision, backlog, sprints, cérémonies, suivi et perspectives.">
+  <link rel="icon" type="image/png" href="assets/logo-proxi.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<svg class="sprite" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="i-map-pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></symbol>
+  <symbol id="i-star" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></symbol>
+  <symbol id="i-store" viewBox="0 0 24 24"><path d="m2 7 4.41-4.41A2 2 0 0 1 7.83 2h8.34a2 2 0 0 1 1.42.59L22 7"/><path d="M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8"/><path d="M15 22v-4a2 2 0 0 0-2-2h-2a2 2 0 0 0-2 2v4"/><path d="M2 7h20"/><path d="M2 10h20v0a2 2 0 0 1-2 2 2.7 2.7 0 0 1-1.59-.63.7.7 0 0 0-.82 0A2.7 2.7 0 0 1 16 12a2.7 2.7 0 0 1-1.59-.63.7.7 0 0 0-.82 0A2.7 2.7 0 0 1 12 12a2.7 2.7 0 0 1-1.59-.63.7.7 0 0 0-.82 0A2.7 2.7 0 0 1 8 12a2.7 2.7 0 0 1-1.59-.63.7.7 0 0 0-.82 0A2.7 2.7 0 0 1 4 12a2 2 0 0 1-2-2Z"/></symbol>
+  <symbol id="i-arrow-right" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></symbol>
+  <symbol id="i-arrow-up-right" viewBox="0 0 24 24"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></symbol>
+  <symbol id="i-basket" viewBox="0 0 24 24"><path d="m15 11-1 9"/><path d="m19 11-4-7"/><path d="M2 11h20"/><path d="m3.5 11 1.6 7.4a2 2 0 0 0 2 1.6h9.8a2 2 0 0 0 2-1.6l1.7-7.4"/><path d="m5 11 4-7"/><path d="m9 11 1 9"/></symbol>
+  <symbol id="i-bike" viewBox="0 0 24 24"><circle cx="18.5" cy="17.5" r="3.5"/><circle cx="5.5" cy="17.5" r="3.5"/><circle cx="15" cy="5" r="1"/><path d="M12 17.5V14l-3-3 4-3 2 3h2"/></symbol>
+  <symbol id="i-compass" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/></symbol>
+  <symbol id="i-clipboard" viewBox="0 0 24 24"><rect x="8" y="2" width="8" height="4" rx="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="M12 11h4"/><path d="M12 16h4"/><path d="M8 11h.01"/><path d="M8 16h.01"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></symbol>
+  <symbol id="i-layers" viewBox="0 0 24 24"><path d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83Z"/><path d="m22 12.18-9.17 4.16a2 2 0 0 1-1.66 0L2 12.18"/><path d="m22 17.18-9.17 4.16a2 2 0 0 1-1.66 0L2 17.18"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+  <symbol id="i-sparkles" viewBox="0 0 24 24"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9L12 3Z"/><path d="M19 15l.7 1.8 1.8.7-1.8.7L19 20l-.7-1.8-1.8-.7 1.8-.7L19 15Z"/><path d="M5 3v4"/><path d="M3 5h4"/></symbol>
+  <symbol id="i-timer" viewBox="0 0 24 24"><line x1="10" x2="14" y1="2" y2="2"/><line x1="12" x2="15" y1="14" y2="11"/><circle cx="12" cy="14" r="8"/></symbol>
+  <symbol id="i-calendar" viewBox="0 0 24 24"><path d="M8 2v4"/><path d="M16 2v4"/><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M3 10h18"/><path d="M8 14h.01"/><path d="M12 14h.01"/><path d="M16 14h.01"/><path d="M8 18h.01"/><path d="M12 18h.01"/><path d="M16 18h.01"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></symbol>
+  <symbol id="i-card" viewBox="0 0 24 24"><rect width="20" height="14" x="2" y="5" rx="2"/><line x1="2" x2="22" y1="10" y2="10"/></symbol>
+  <symbol id="i-navigation" viewBox="0 0 24 24"><polygon points="3 11 22 2 13 21 11 13 3 11"/></symbol>
+  <symbol id="i-bell" viewBox="0 0 24 24"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></symbol>
+  <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/></symbol>
+  <symbol id="i-trend" viewBox="0 0 24 24"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/><polyline points="16 7 22 7 22 13"/></symbol>
+  <symbol id="i-circle-check" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></symbol>
+  <symbol id="i-alert" viewBox="0 0 24 24"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3"/><path d="M12 9v4"/><path d="M12 17h.01"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><rect width="14" height="20" x="5" y="2" rx="2" ry="2"/><path d="M12 18h.01"/></symbol>
+  <symbol id="i-route" viewBox="0 0 24 24"><circle cx="6" cy="19" r="3"/><path d="M9 19h8.5a3.5 3.5 0 0 0 0-7h-11a3.5 3.5 0 0 1 0-7H15"/><circle cx="18" cy="5" r="3"/></symbol>
+  <symbol id="i-package" viewBox="0 0 24 24"><path d="M11 21.73a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73z"/><path d="M12 22V12"/><polyline points="3.29 7 12 12 20.71 7"/><path d="m7.5 4.27 9 5.15"/></symbol>
+</svg>
+
+<main id="stage" class="stage" data-theme="dark">
+
+  <!-- ============ SLIDE 1 · OUVERTURE ============ -->
+  <section class="slide s1" data-theme="dark" data-title="Proxi App — Le quartier, à portée de main." data-note="Bonjour à tous. Nous sommes Ayyoub, Ilyas et Zakaria, et nous présentons Proxi App : une marketplace mobile qui relie clients, commerçants et livreurs d'un même quartier. Nous allons vous montrer comment nous avons conduit ce projet avec Scrum, de la vision produit jusqu'à la démo.">
+    <svg class="s1-map" viewBox="0 0 1600 900" fill="none" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+      <g stroke="#FFFFFF" stroke-opacity=".085" stroke-width="1.3">
+        <path d="M-40 130 C 240 110, 420 220, 700 180 S 1120 66, 1660 158"/>
+        <path d="M-40 330 C 200 300, 380 390, 640 350 S 1080 250, 1660 330"/>
+        <path d="M-40 560 C 280 520, 460 620, 760 570 S 1180 470, 1660 560"/>
+        <path d="M-40 790 C 250 750, 520 830, 800 790 S 1230 690, 1660 770"/>
+        <path d="M220 -40 C 250 220, 170 420, 240 640 S 330 860, 310 940"/>
+        <path d="M560 -40 C 590 180, 500 380, 560 560 S 640 820, 610 940"/>
+        <path d="M980 -40 C 1020 190, 920 380, 1000 560 S 1080 800, 1040 940"/>
+        <path d="M1340 -40 C 1380 200, 1270 420, 1350 610 S 1420 830, 1390 940"/>
+      </g>
+      <g stroke="#8FD37C" stroke-opacity=".38" stroke-width="2.4" stroke-dasharray="2 11" stroke-linecap="round">
+        <path d="M70 724 C 250 684, 304 566, 474 526 S 754 560, 838 424 S 902 256, 1128 224 S 1320 190, 1436 122"/>
+      </g>
+      <g fill="#F99B32">
+        <circle cx="474" cy="526" r="6"/><circle cx="838" cy="424" r="6"/><circle cx="1128" cy="224" r="6"/>
+      </g>
+      <g fill="none" stroke="#F99B32" stroke-opacity=".5" stroke-width="1.5">
+        <circle cx="474" cy="526" r="17"/><circle cx="838" cy="424" r="17"/><circle cx="1128" cy="224" r="17"/>
+      </g>
+    </svg>
+    <div class="s1-noise"></div>
+
+    <header class="s1-top">
+      <div class="brand-lockup anim anim-left" style="--d:.05s">
+        <div class="logo-badge"><img src="assets/logo-proxi.png" alt="Logo Proxi App"></div>
+        <div class="brand-text">
+          <span class="brand-name">Proxi App</span>
+          <span class="brand-sub">Projet Scrum · 2026</span>
+        </div>
+      </div>
+      <div class="s1-edition anim anim-right" style="--d:.15s">Dossier de projet <i></i> 11 slides</div>
+    </header>
+
+    <div class="s1-copy">
+      <div class="eyebrow anim" style="--d:.12s"><span class="pulse-dot"></span> Projet Scrum · Application mobile</div>
+      <h1 class="s1-title"><span class="line"><span class="anim" style="--d:.2s">Proxi</span> <span class="anim accent-word" style="--d:.32s">App</span></span></h1>
+      <p class="s1-tagline anim" style="--d:.48s">Le quartier, <em>à portée de main.</em></p>
+      <p class="s1-lead anim" style="--d:.6s">Une marketplace mobile qui relie clients, commerçants et livreurs.</p>
+      <div class="s1-team">
+        <div class="team-pill anim" style="--d:.74s"><span class="avatar">EA</span><span><b>ELMAHI</b> Ayyoub</span></div>
+        <div class="team-pill anim" style="--d:.82s"><span class="avatar">MI</span><span><b>MARDHI</b> Ilyas</span></div>
+        <div class="team-pill anim" style="--d:.9s"><span class="avatar">ZA</span><span><b>ZAMMOURI</b> Zakaria</span></div>
+      </div>
+    </div>
+
+    <div class="s1-visual">
+      <div class="s1-orbit o2"></div>
+      <div class="s1-orbit o1"></div>
+      <div class="s1-orbit o3"></div>
+      <div class="s1-blob"></div>
+      <div class="s1-leaf anim anim-pop" style="--d:1.35s"><svg class="ico"><use href="#i-leaf"/></svg></div>
+
+      <div class="s1-phone s1-p-back anim anim-scale" style="--d:.7s; --rot:-8deg; --fd:.9s">
+        <div class="rot"><div class="phone"><img src="assets/screens/driver-deliveries.png" alt="Écran des livraisons du livreur Proxi"></div></div>
+      </div>
+      <div class="s1-phone s1-p-mid anim anim-scale" style="--d:.56s; --rot:7deg; --fd:.35s">
+        <div class="rot"><div class="phone"><img src="assets/screens/merchant-orders.png" alt="Écran des commandes du commerçant Proxi"></div></div>
+      </div>
+      <div class="s1-phone s1-p-front anim anim-scale" style="--d:.42s; --rot:-2.5deg; --fd:0s">
+        <div class="rot"><div class="phone"><img src="assets/screens/client-home.png" alt="Écran d'accueil client Proxi"></div></div>
+      </div>
+
+      <div class="s1-float fb-rating anim anim-pop" style="--d:1.08s">
+        <span class="fb-ico orange"><svg class="ico"><use href="#i-star"/></svg></span>
+        <div><b>4,8 / 5</b><span class="stars" aria-hidden="true">★★★★★</span><small>note livreur</small></div>
+      </div>
+      <div class="s1-float s1-float-2 anim anim-pop" style="--d:1.24s">
+        <span class="fb-ico"><svg class="ico"><use href="#i-bike"/></svg></span>
+        <div><b>Livraison fluide</b><small>Trois espaces, une app</small></div>
+      </div>
+      <div class="s1-chipline anim" style="--d:1.15s"><svg class="ico"><use href="#i-leaf"/></svg> Client · Commerçant · Livreur</div>
+    </div>
+
+    <div class="s1-foot anim" style="--d:1s"><svg class="ico"><use href="#i-arrow-right"/></svg> Faites défiler · 11 slides</div>
+  </section>
+
+  <!-- ============ SLIDE 2 · VISION PRODUIT ============ -->
+  <section class="slide s2" data-theme="light" data-title="Un quartier. Une app. Trois rôles." data-note="Notre vision tient en une phrase : rapprocher les habitants des commerces de proximité. Proxi App réunit trois rôles dans une seule expérience mobile — le client commande, le commerçant pilote, le livreur exécute — avec trois principes directeurs : proximité, simplicité, confiance.">
+    <div class="s2-grid"></div>
+    <header class="meta">
+      <div class="meta-left"><span class="meta-num">02</span><span class="meta-rule"></span><span class="meta-kicker">Vision produit</span></div>
+      <div class="meta-right">
+        <div class="presenter"><span class="avatar">EA</span><span><b>Ayyoub</b><small>Product Owner &amp; Dev Client</small></span></div>
+        <img class="meta-logo" src="assets/logo-proxi.png" alt="">
+      </div>
+    </header>
+
+    <div class="s2-copy">
+      <h2 class="s2-title"><span class="anim" style="--d:.08s">Un quartier.</span><br><span class="anim" style="--d:.18s">Une app.</span><br><span class="anim mark" style="--d:.28s">Trois rôles.</span></h2>
+      <p class="s2-lead anim" style="--d:.42s">Proxi App rapproche les habitants des <b>commerces de proximité</b> : commander, gérer, livrer — dans une seule expérience mobile, simple et rapide.</p>
+      <div class="s2-principles">
+        <div class="principle anim" style="--d:.58s"><span class="pr-ico"><svg class="ico"><use href="#i-map-pin"/></svg></span><b>Proximité</b></div>
+        <div class="principle anim" style="--d:.68s"><span class="pr-ico"><svg class="ico"><use href="#i-sparkles"/></svg></span><b>Simplicité</b></div>
+        <div class="principle anim" style="--d:.78s"><span class="pr-ico"><svg class="ico"><use href="#i-shield"/></svg></span><b>Confiance</b></div>
+      </div>
+    </div>
+
+    <div class="s2-visual">
+      <div class="s2-blob"></div>
+      <div class="s2-accent anim anim-pop" style="--d:.42s"></div>
+      <figure class="s2-photo anim anim-clip" style="--d:.22s">
+        <img src="assets/photos/shop-grocery.jpg" alt="Étal de fruits et légumes d'un commerce de quartier">
+        <figcaption><span class="tag orange">Local &amp; rapide</span></figcaption>
+      </figure>
+      <div class="s2-dots"></div>
+      <div class="s2-stat anim anim-pop" style="--d:.86s">
+        <span class="stat-num">3</span>
+        <span><b>rôles connectés</b><small>1 seule application</small></span>
+      </div>
+      <div class="s2-tag anim anim-pop" style="--d:1s"><svg class="ico"><use href="#i-phone"/></svg> Mobile first</div>
+    </div>
+  </section>
+
+  <!-- ============ SLIDE 3 · TROIS EXPÉRIENCES ============ -->
+  <section class="slide s3" data-theme="dark" data-title="Trois rôles, une même fluidité." data-note="Voici les trois espaces réels de l'application. Côté client, on explore les boutiques, on remplit son panier et on suit sa commande. Côté commerçant, on pilote les commandes, le catalogue et le stock. Côté livreur, on gère sa disponibilité, ses courses et ses gains. Les captures projetées sont de vraies captures de l'app.">
+    <header class="meta meta-light">
+      <div class="meta-left"><span class="meta-num">03</span><span class="meta-rule"></span><span class="meta-kicker">Trois expériences</span></div>
+      <div class="meta-right">
+        <div class="presenter"><span class="avatar">EA</span><span><b>Ayyoub</b><small>Product Owner &amp; Dev Client</small></span></div>
+        <img class="meta-logo" src="assets/logo-proxi.png" alt="">
+      </div>
+    </header>
+
+    <div class="s3-head">
+      <h2 class="s3-title anim anim-left" style="--d:.06s">Trois rôles, <span>une même fluidité.</span></h2>
+      <p class="s3-lead anim anim-right" style="--d:.18s">Une app, trois parcours pensés pour aller vite : commander en quelques taps, piloter son commerce, livrer sans friction.</p>
+    </div>
+
+    <div class="s3-cols">
+      <article class="role-col rc-forest anim" style="--d:.3s">
+        <div class="role-head">
+          <span class="role-ico ico-forest"><svg class="ico"><use href="#i-basket"/></svg></span>
+          <div><h3>Client</h3><p>Explorer · Commander · Suivre</p></div>
+          <span class="role-tag">Espace 01</span>
+        </div>
+        <div class="phone-wrap"><div class="phone" style="width:236px"><img src="assets/screens/client-home.png" alt="Accueil de l'espace client Proxi"></div></div>
+      </article>
+      <article class="role-col rc-orange anim" style="--d:.42s">
+        <div class="role-head">
+          <span class="role-ico ico-orange"><svg class="ico"><use href="#i-store"/></svg></span>
+          <div><h3>Commerçant</h3><p>Ventes · Stock · Commandes</p></div>
+          <span class="role-tag">Espace 02</span>
+        </div>
+        <div class="phone-wrap"><div class="phone" style="width:236px"><img src="assets/screens/merchant-orders.png" alt="Commandes de l'espace commerçant Proxi"></div></div>
+      </article>
+      <article class="role-col rc-leaf anim" style="--d:.54s">
+        <div class="role-head">
+          <span class="role-ico ico-mint"><svg class="ico"><use href="#i-bike"/></svg></span>
+          <div><h3>Livreur</h3><p>Courses · Livraison · Gains</p></div>
+          <span class="role-tag">Espace 03</span>
+        </div>
+        <div class="phone-wrap"><div class="phone" style="width:236px"><img src="assets/screens/driver-deliveries.png" alt="Livraisons de l'espace livreur Proxi"></div></div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ============ SLIDE 4 · ÉQUIPE & RÔLES ============ -->
+  <section class="slide s4" data-theme="light" data-title="Une équipe, trois casquettes." data-note="Nous avons réparti les rôles Scrum en tenant compte des modules de l'app. Je suis Product Owner et développeur client : je porte la vision et les priorités. Ilyas est développeur commerçant et référent backlog : il traduit les besoins métier en user stories. Zakaria est Scrum Master et développeur livreur : il veille au rythme, aux cérémonies et à la qualité.">
+    <figure class="s4-photo">
+      <img src="assets/photos/team-whiteboard.jpg" alt="Équipe de développeurs réunie autour d'une table de travail">
+      <div class="s4-photo-top anim anim-left" style="--d:.3s">
+        <div class="logo-badge sm"><img src="assets/logo-proxi.png" alt="Logo Proxi App"></div>
+      </div>
+      <figcaption class="s4-quote">
+        <p class="anim anim-left" style="--d:.55s">« Trois devs,<br><em>une seule roadmap.</em> »</p>
+      </figcaption>
+    </figure>
+    <div class="s4-content">
+      <header class="meta">
+        <div class="meta-left"><span class="meta-num">04</span><span class="meta-rule"></span><span class="meta-kicker">Équipe &amp; rôles Scrum</span></div>
+        <div class="meta-right">
+          <div class="presenter"><span class="avatar">EA</span><span><b>Ayyoub</b><small>Product Owner &amp; Dev Client</small></span></div>
+          <img class="meta-logo" src="assets/logo-proxi.png" alt="">
+        </div>
+      </header>
+      <h2 class="s4-title anim" style="--d:.1s">Une équipe,<br><span>trois casquettes.</span></h2>
+      <div class="s4-roles">
+        <article class="role-row rr-a anim anim-right" style="--d:.24s">
+          <span class="rr-ico"><svg class="ico"><use href="#i-compass"/></svg></span>
+          <div class="rr-main">
+            <div class="rr-top"><h3>ELMAHI Ayyoub</h3><span class="rr-role">Product Owner · Dev Client</span></div>
+            <p>Vision produit, priorités et parcours client.</p>
+          </div>
+          <span class="rr-badge">01</span>
+        </article>
+        <article class="role-row rr-b anim anim-right" style="--d:.36s">
+          <span class="rr-ico"><svg class="ico"><use href="#i-clipboard"/></svg></span>
+          <div class="rr-main">
+            <div class="rr-top"><h3>MARDHI Ilyas</h3><span class="rr-role">Dev Commerçant · Backlog</span></div>
+            <p>Besoins métier, user stories, catalogue.</p>
+          </div>
+          <span class="rr-badge">02</span>
+        </article>
+        <article class="role-row rr-c anim anim-right" style="--d:.48s">
+          <span class="rr-ico"><svg class="ico"><use href="#i-shield"/></svg></span>
+          <div class="rr-main">
+            <div class="rr-top"><h3>ZAMMOURI Zakaria</h3><span class="rr-role">Scrum Master · Dev Livreur</span></div>
+            <p>Cérémonies, flux et qualité.</p>
+          </div>
+          <span class="rr-badge">03</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SLIDE 5 · PRODUCT BACKLOG ============ -->
+  <section class="slide s5" data-theme="light" data-title="Un backlog priorisé, pas une liste de souhaits." data-note="Le backlog compte 12 user stories réparties en 4 épics, pour 58 points. Nous avons priorisé par valeur : le parcours client d'abord, puis le commerçant, le livreur et le socle technique. Chaque story est estimée en points et rattachée à un épic.">
+    <div class="s5-rail"></div>
+    <div class="s5-shape"></div>
+    <header class="meta">
+      <div class="meta-left"><span class="meta-num">05</span><span class="meta-rule"></span><span class="meta-kicker">Product Backlog</span></div>
+      <div class="meta-right">
+        <div class="presenter"><span class="avatar av-orange">MI</span><span><b>Ilyas</b><small>Dev Commerçant &amp; référent Backlog</small></span></div>
+        <img class="meta-logo" src="assets/logo-proxi.png" alt="">
+      </div>
+    </header>
+
+    <div class="s5-left">
+      <h2 class="s5-title anim anim-left" style="--d:.06s">Un backlog priorisé, <span>pas une liste de souhaits.</span></h2>
+      <p class="s5-lead anim anim-left" style="--d:.18s"><b>12 user stories</b>, <b>4 épics</b>, <b>58 points</b>. Priorité au parcours essentiel : explorer, commander, livrer.</p>
+      <div class="s5-stats">
+        <div class="stat-tile anim anim-pop" style="--d:.34s"><span class="stat-val" data-count="58">58</span><span class="stat-lab">points</span></div>
+        <div class="stat-tile anim anim-pop" style="--d:.42s"><span class="stat-val" data-count="12">12</span><span class="stat-lab">user stories</span></div>
+        <div class="stat-tile anim anim-pop" style="--d:.5s"><span class="stat-val" data-count="4">4</span><span class="stat-lab">épics</span></div>
+      </div>
+    </div>
+
+    <div class="s5-epics">
+      <article class="epic ep-forest anim anim-right" style="--d:.22s">
+        <div class="epic-rank">01</div>
+        <div class="epic-body">
+          <div class="epic-top"><h3>Commander</h3></div>
+          <div class="epic-tags"><span>Compte</span><span>Accueil</span><span>Explorer</span><span>Panier</span><span>Suivi</span></div>
+        </div>
+        <div class="epic-meta"><div class="epic-pts"><b>24</b><small>pts</small></div><div class="epic-bar"><span class="grow-w" style="--w:100%; --bd:.55s"></span></div></div>
+      </article>
+      <article class="epic ep-orange anim anim-right" style="--d:.34s">
+        <div class="epic-rank">02</div>
+        <div class="epic-body">
+          <div class="epic-top"><h3>Piloter</h3></div>
+          <div class="epic-tags"><span>Dashboard</span><span>Commandes</span><span>Produits</span><span>Stock</span></div>
+        </div>
+        <div class="epic-meta"><div class="epic-pts"><b>18</b><small>pts</small></div><div class="epic-bar"><span class="grow-w" style="--w:75%; --bd:.68s"></span></div></div>
+      </article>
+      <article class="epic ep-leaf anim anim-right" style="--d:.46s">
+        <div class="epic-rank">03</div>
+        <div class="epic-body">
+          <div class="epic-top"><h3>Livrer</h3></div>
+          <div class="epic-tags"><span>Courses</span><span>Historique</span></div>
+        </div>
+        <div class="epic-meta"><div class="epic-pts"><b>11</b><small>pts</small></div><div class="epic-bar"><span class="grow-w" style="--w:45.8%; --bd:.8s"></span></div></div>
+      </article>
+      <article class="epic ep-teal anim anim-right" style="--d:.58s">
+        <div class="epic-rank">04</div>
+        <div class="epic-body">
+          <div class="epic-top"><h3>Socle</h3></div>
+          <div class="epic-tags"><span>Rôles &amp; accès</span></div>
+        </div>
+        <div class="epic-meta"><div class="epic-pts"><b>5</b><small>pts</small></div><div class="epic-bar"><span class="grow-w" style="--w:20.8%; --bd:.92s"></span></div></div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ============ SLIDE 6 · PLANIFICATION DES SPRINTS ============ -->
+  <section class="slide s6" data-theme="dark" data-title="Trois sprints, un rythme tenu." data-note="Nous avons planifié un sprint 0 de cadrage, puis trois sprints de deux semaines. Le sprint 1 construit le socle et le parcours client, le sprint 2 outille le commerçant et le livreur, le sprint 3 est consacré au polish, aux tests et à la démo finale. Chaque sprint se termine par un incrément démontrable.">
+    <header class="meta meta-light">
+      <div class="meta-left"><span class="meta-num">06</span><span class="meta-rule"></span><span class="meta-kicker">Planification des sprints</span></div>
+      <div class="meta-right">
+        <div class="presenter"><span class="avatar">MI</span><span><b>Ilyas</b><small>Dev Commerçant &amp; référent Backlog</small></span></div>
+        <img class="meta-logo" src="assets/logo-proxi.png" alt="">
+      </div>
+    </header>
+
+    <div class="s6-head">
+      <h2 class="s6-title anim anim-left" style="--d:.06s">Trois sprints, <span>un rythme tenu.</span></h2>
+      <div class="s6-kicker anim anim-right" style="--d:.16s"><b>3 × 2 semaines</b><i></i> cadrage</div>
+    </div>
+
+    <div class="s6-track">
+      <div class="s6-line"><span class="s6-fill"></span></div>
+      <div class="ms m-top m0 anim" style="--d:.25s">
+        <div class="ms-node"><span class="node-dot">S0</span></div>
+        <div class="ms-card">
+          <span class="ms-phase">Sprint 0 · 2 jours</span><span class="ms-pts">2 j</span>
+          <h3>Cadrage</h3><p>Périmètre &amp; backlog.</p>
+        </div>
+      </div>
+      <div class="ms m-bottom m1 anim" style="--d:.46s">
+        <div class="ms-node"><span class="node-dot">S1</span></div>
+        <div class="ms-card">
+          <span class="ms-phase">Sprint 1 · 2 semaines</span><span class="ms-pts">20 pts</span>
+          <h3>Socle &amp; client</h3><p>Parcours client de A à Z.</p>
+        </div>
+      </div>
+      <div class="ms m-top m2 anim" style="--d:.67s">
+        <div class="ms-node"><span class="node-dot">S2</span></div>
+        <div class="ms-card">
+          <span class="ms-phase">Sprint 2 · 2 semaines</span><span class="ms-pts">22 pts</span>
+          <h3>Commerçant &amp; livreur</h3><p>Ventes, stock, livraison.</p>
+        </div>
+      </div>
+      <div class="ms m-bottom m3 anim" style="--d:.88s">
+        <div class="ms-node"><span class="node-dot">S3</span></div>
+        <div class="ms-card">
+          <span class="ms-phase">Sprint 3 · 2 semaines</span><span class="ms-pts">16 pts</span>
+          <h3>Qualité &amp; démo</h3><p>Tests, polish, démo finale.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="s6-summary anim" style="--d:1.05s">
+      <div class="s6-sum-item"><b>3</b><span>sprints</span></div>
+      <div class="s6-sum-item"><b>6</b><span>semaines</span></div>
+      <div class="s6-sum-item"><b>58</b><span>points</span></div>
+      <div class="s6-sum-item"><b>3</b><span>démos</span></div>
+      <span class="s6-sum-arrow"><svg class="ico"><use href="#i-arrow-right"/></svg></span>
+    </div>
+  </section>
+
+  <!-- ============ SLIDE 7 · RÉPARTITION DES FEATURES ============ -->
+  <section class="slide s7" data-theme="light" data-title="Chacun son terrain, un produit commun." data-note="La répartition suit les modules : je prends le parcours client, Ilyas l'espace commerçant, Zakaria l'espace livreur et la qualité. Les captures montrent les écrans réellement développés par chacun. On garde une revue croisée pour éviter les silos.">
+    <header class="meta">
+      <div class="meta-left"><span class="meta-num">07</span><span class="meta-rule"></span><span class="meta-kicker">Répartition des features</span></div>
+      <div class="meta-right">
+        <div class="presenter"><span class="avatar av-orange">MI</span><span><b>Ilyas</b><small>Dev Commerçant &amp; référent Backlog</small></span></div>
+        <img class="meta-logo" src="assets/logo-proxi.png" alt="">
+      </div>
+    </header>
+
+    <div class="s7-head">
+      <h2 class="s7-title anim anim-left" style="--d:.06s">Chacun son terrain, <span>un produit commun.</span></h2>
+      <span class="s7-pill anim anim-right" style="--d:.16s"><svg class="ico"><use href="#i-layers"/></svg> 58 pts · 3 espaces</span>
+    </div>
+
+    <div class="s7-cols">
+      <article class="owner ow-forest anim" style="--d:.22s">
+        <div class="owner-top">
+          <span class="owner-no">01</span>
+          <div class="owner-id"><h3>Ayyoub</h3><p>Product Owner · Dev Client</p></div>
+          <span class="owner-pts"><b>24</b> pts</span>
+          <div class="owner-phone"><div class="rot"><div class="phone"><img src="assets/screens/client-home.png" alt="Écran d'accueil client Proxi"></div></div></div>
+        </div>
+        <div class="owner-body">
+          <ul class="owner-list">
+            <li><svg class="ico"><use href="#i-check"/></svg>Compte &amp; rôles</li>
+            <li><svg class="ico"><use href="#i-check"/></svg>Accueil</li>
+            <li><svg class="ico"><use href="#i-check"/></svg>Explorer</li>
+            <li><svg class="ico"><use href="#i-check"/></svg>Panier &amp; checkout</li>
+            <li><svg class="ico"><use href="#i-check"/></svg>Suivi commande</li>
+          </ul>
+          <div class="owner-foot"><span>5 stories</span><span class="owner-share"><i class="grow-w" style="--w:100%; --bd:.6s"></i></span></div>
+        </div>
+      </article>
+      <article class="owner ow-orange anim" style="--d:.34s">
+        <div class="owner-top">
+          <span class="owner-no">02</span>
+          <div class="owner-id"><h3>Ilyas</h3><p>Dev Commerçant · Backlog</p></div>
+          <span class="owner-pts"><b>18</b> pts</span>
+          <div class="owner-phone"><div class="rot"><div class="phone"><img src="assets/screens/merchant-products.png" alt="Écran produits du commerçant Proxi"></div></div></div>
+        </div>
+        <div class="owner-body">
+          <ul class="owner-list">
+            <li><svg class="ico"><use href="#i-check"/></svg>Dashboard</li>
+            <li><svg class="ico"><use href="#i-check"/></svg>Commandes</li>
+            <li><svg class="ico"><use href="#i-check"/></svg>Produits</li>
+            <li><svg class="ico"><use href="#i-check"/></svg>Stock &amp; alertes</li>
+          </ul>
+          <div class="owner-foot"><span>4 stories</span><span class="owner-share"><i class="grow-w" style="--w:75%; --bd:.72s"></i></span></div>
+        </div>
+      </article>
+      <article class="owner ow-teal anim" style="--d:.46s">
+        <div class="owner-top">
+          <span class="owner-no">03</span>
+          <div class="owner-id"><h3>Zakaria</h3><p>Scrum Master · Dev Livreur</p></div>
+          <span class="owner-pts"><b>16</b> pts</span>
+          <div class="owner-phone"><div class="rot"><div class="phone"><img src="assets/screens/driver-delivery-detail.png" alt="Écran détail d'une livraison Proxi"></div></div></div>
+        </div>
+        <div class="owner-body">
+          <ul class="owner-list">
+            <li><svg class="ico"><use href="#i-check"/></svg>Disponibilité</li>
+            <li><svg class="ico"><use href="#i-check"/></svg>Livraisons</li>
+            <li><svg class="ico"><use href="#i-check"/></svg>Historique</li>
+            <li><svg class="ico"><use href="#i-check"/></svg>Qualité &amp; démo</li>
+          </ul>
+          <div class="owner-foot"><span>3 stories</span><span class="owner-share"><i class="grow-w" style="--w:66.7%; --bd:.84s"></i></span></div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ============ SLIDE 8 · CÉRÉMONIES SCRUM ============ -->
+  <section class="slide s8" data-theme="light" data-title="Un rythme hebdomadaire, pas des réunions." data-note="Le rythme de la semaine est simple et tenu. Lundi, sprint planning pour choisir et estimer. Chaque jour, un daily de 15 minutes. Le mercredi, on en profite pour réajuster le backlog. Le vendredi, revue informelle. Et en fin de sprint, démo et rétrospective. Ces rituels restent courts et utiles.">
+    <header class="meta">
+      <div class="meta-left"><span class="meta-num">08</span><span class="meta-rule"></span><span class="meta-kicker">Cérémonies Scrum</span></div>
+      <div class="meta-right">
+        <div class="presenter"><span class="avatar av-leaf">ZA</span><span><b>Zakaria</b><small>Scrum Master &amp; Dev Livreur</small></span></div>
+        <img class="meta-logo" src="assets/logo-proxi.png" alt="">
+      </div>
+    </header>
+
+    <div class="s8-head">
+      <h2 class="s8-title anim anim-left" style="--d:.06s">Un rythme hebdomadaire, <span>pas des réunions.</span></h2>
+    </div>
+
+    <div class="s8-week">
+      <article class="day d-orange anim" data-day="01" style="--d:.14s">
+        <div class="day-top"><span class="day-name">Lundi</span><span class="day-time"><svg class="ico"><use href="#i-clock"/></svg>45 min</span></div>
+        <span class="ritual-ico"><svg class="ico"><use href="#i-calendar"/></svg></span>
+        <h3>Sprint Planning</h3>
+        <p>Choisir &amp; s'engager.</p>
+      </article>
+      <article class="day d-forest anim" data-day="02" style="--d:.24s">
+        <div class="day-top"><span class="day-name">Mardi</span><span class="day-time"><svg class="ico"><use href="#i-clock"/></svg>15 min</span></div>
+        <span class="ritual-ico"><svg class="ico"><use href="#i-timer"/></svg></span>
+        <h3>Daily</h3>
+        <p>Hier · aujourd'hui · obstacles.</p>
+      </article>
+      <article class="day d-soft d-leaf anim" data-day="03" style="--d:.34s">
+        <div class="day-top"><span class="day-name">Mercredi</span><span class="day-time"><svg class="ico"><use href="#i-clock"/></svg>15 min</span></div>
+        <span class="ritual-ico"><svg class="ico"><use href="#i-clipboard"/></svg></span>
+        <h3>Daily + backlog</h3>
+        <p>Réajuster les priorités.</p>
+      </article>
+      <article class="day d-forest anim" data-day="04" style="--d:.44s">
+        <div class="day-top"><span class="day-name">Jeudi</span><span class="day-time"><svg class="ico"><use href="#i-clock"/></svg>15 min</span></div>
+        <span class="ritual-ico"><svg class="ico"><use href="#i-timer"/></svg></span>
+        <h3>Daily</h3>
+        <p>Débloquer, avancer.</p>
+      </article>
+      <article class="day d-dark anim" data-day="05" style="--d:.54s">
+        <div class="day-top"><span class="day-name">Vendredi</span><span class="day-time"><svg class="ico"><use href="#i-clock"/></svg>20 min</span></div>
+        <span class="ritual-ico"><svg class="ico"><use href="#i-sparkles"/></svg></span>
+        <h3>Revue informelle</h3>
+        <p>Montrer, ajuster.</p>
+      </article>
+    </div>
+
+    <div class="s8-bottom">
+      <article class="closing-card anim anim-left" style="--d:.62s">
+        <span class="closing-ico"><svg class="ico"><use href="#i-sparkles"/></svg></span>
+        <div class="closing-main">
+          <h3>Démo + rétrospective</h3>
+          <p>Bilan &amp; amélioration.</p>
+        </div>
+        <div class="closing-badge"><b>S+2</b></div>
+      </article>
+      <figure class="s8-photo anim anim-right" style="--d:.74s">
+        <img src="assets/photos/team-meeting.jpg" alt="Équipe réunie autour d'une table dans un espace de travail">
+      </figure>
+    </div>
+  </section>
+
+  <!-- ============ SLIDE 9 · SUIVI, BURNDOWN & OBSTACLES ============ -->
+  <section class="slide s9" data-theme="light" data-title="Mesurer, anticiper, débloquer." data-note="Pour piloter, trois signaux simples. Le burndown du sprint 3 est mis à jour chaque soir : 16 points engagés, 16 livrés. La vélocité progresse de 20 à 22 points, puis 16 sur le sprint de finition, soit 58 points au total. Trois obstacles ont été levés : le setup Expo, les données de démo et l'accès multi-rôles.">
+    <header class="meta">
+      <div class="meta-left"><span class="meta-num">09</span><span class="meta-rule"></span><span class="meta-kicker">Suivi &amp; obstacles</span></div>
+      <div class="meta-right">
+        <div class="presenter"><span class="avatar av-leaf">ZA</span><span><b>Zakaria</b><small>Scrum Master &amp; Dev Livreur</small></span></div>
+        <img class="meta-logo" src="assets/logo-proxi.png" alt="">
+      </div>
+    </header>
+
+    <div class="s9-head">
+      <h2 class="s9-title anim anim-left" style="--d:.06s">Mesurer, anticiper, <span>débloquer.</span></h2>
+      <div class="s9-kpis anim anim-right" style="--d:.16s">
+        <span class="kpi"><b>58</b> pts livrés</span>
+        <span class="kpi"><b>3/3</b> sprints</span>
+        <span class="kpi"><b>0</b> report</span>
+      </div>
+    </div>
+
+    <div class="s9-grid">
+      <article class="panel burndown anim" style="--d:.18s">
+        <div class="panel-head">
+          <div><h3>Burndown · Sprint 3</h3><p>16 points engagés</p></div>
+          <div class="legend"><span><i class="lg-line dashed"></i>Idéal</span><span><i class="lg-line"></i>Réel</span></div>
+        </div>
+        <div class="chart-wrap">
+          <svg viewBox="0 0 760 360" role="img" aria-label="Burndown du sprint 3 : 16 points restants au jour 1, zéro au jour 10">
+            <defs>
+              <linearGradient id="areaGrad" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#0B7354" stop-opacity=".28"/>
+                <stop offset="100%" stop-color="#0B7354" stop-opacity="0"/>
+              </linearGradient>
+            </defs>
+            <g class="grid-line">
+              <line x1="46" y1="24" x2="736" y2="24"/>
+              <line x1="46" y1="97" x2="736" y2="97"/>
+              <line x1="46" y1="170" x2="736" y2="170"/>
+              <line x1="46" y1="243" x2="736" y2="243"/>
+              <line x1="46" y1="316" x2="736" y2="316"/>
+            </g>
+            <g class="axis-text">
+              <text x="34" y="28" text-anchor="end">16</text>
+              <text x="34" y="101" text-anchor="end">12</text>
+              <text x="34" y="174" text-anchor="end">8</text>
+              <text x="34" y="247" text-anchor="end">4</text>
+              <text x="34" y="320" text-anchor="end">0</text>
+              <text x="46" y="342" text-anchor="middle">J1</text>
+              <text x="184" y="342" text-anchor="middle">J3</text>
+              <text x="322" y="342" text-anchor="middle">J5</text>
+              <text x="460" y="342" text-anchor="middle">J7</text>
+              <text x="598" y="342" text-anchor="middle">J9</text>
+              <text x="736" y="342" text-anchor="end">J10</text>
+            </g>
+            <line class="ideal-line" x1="46" y1="24" x2="736" y2="316"/>
+            <path class="area-fill" d="M46 24 L115 42.25 L184 78.75 L253 97 L322 170 L391 188.25 L460 224.75 L529 243 L598 279.5 L667 297.75 L736 316 L46 316 Z"/>
+            <path class="real-line" pathLength="1" d="M46 24 L115 42.25 L184 78.75 L253 97 L322 170 L391 188.25 L460 224.75 L529 243 L598 279.5 L667 297.75 L736 316"/>
+            <circle class="end-ring" cx="736" cy="316" r="9"/>
+            <circle class="real-dot" cx="736" cy="316" r="6"/>
+          </svg>
+          <div class="chart-callout anim anim-pop" style="--d:1.9s"><b>0</b><span><b>pt restant</b>Sprint 3 livré</span></div>
+        </div>
+        <div class="burn-stats">
+          <div><b>16</b><span>engagés</span></div>
+          <div><b>16</b><span>livrés</span></div>
+          <div><b>0</b><span>report</span></div>
+        </div>
+      </article>
+
+      <div class="s9-right">
+        <article class="panel velocity anim anim-right" style="--d:.32s">
+          <div class="panel-head"><h3>Vélocité</h3><span class="pill-soft">pts / sprint</span></div>
+          <div class="bars">
+            <div class="bar-col"><span class="bar-val">20</span><div class="bar-track"><span class="bar-fill bf-leaf" style="--h:76%; --d:.6s"></span></div><span class="bar-lab">Sprint 1</span></div>
+            <div class="bar-col"><span class="bar-val">22</span><div class="bar-track"><span class="bar-fill bf-forest" style="--h:84%; --d:.74s"></span></div><span class="bar-lab">Sprint 2</span></div>
+            <div class="bar-col"><span class="bar-val">16</span><div class="bar-track"><span class="bar-fill bf-orange" style="--h:61%; --d:.88s"></span></div><span class="bar-lab">Sprint 3</span></div>
+          </div>
+          <div class="vel-foot"><span>Total</span><b>58 pts</b></div>
+        </article>
+
+        <article class="panel obstacles anim anim-right" style="--d:.46s">
+          <div class="panel-head"><h3>3 obstacles levés</h3><span class="done-chip"><svg class="ico"><use href="#i-check"/></svg> Rien d'ouvert</span></div>
+          <ul>
+            <li><span class="ob-ico"><svg class="ico"><use href="#i-alert"/></svg></span><span class="ob-name">Setup Expo</span><svg class="ico ob-ok"><use href="#i-circle-check"/></svg></li>
+            <li><span class="ob-ico"><svg class="ico"><use href="#i-layers"/></svg></span><span class="ob-name">Données de démo</span><svg class="ico ob-ok"><use href="#i-circle-check"/></svg></li>
+            <li><span class="ob-ico"><svg class="ico"><use href="#i-route"/></svg></span><span class="ob-name">Accès multi-rôles</span><svg class="ico ob-ok"><use href="#i-circle-check"/></svg></li>
+          </ul>
+        </article>
+      </div>
+    </div>
+
+    <div class="s9-insight anim" style="--d:.7s">
+      <span><svg class="ico"><use href="#i-circle-check"/></svg> Aucun point reporté sur les trois sprints.</span>
+      <span><b>3/3</b> sprints livrés</span>
+    </div>
+  </section>
+
+  <!-- ============ SLIDE 10 · QUALITÉ, TESTS & DÉMO ============ -->
+  <section class="slide s10" data-theme="light" data-title="Tester comme on livre. Montrer comme on utilise." data-note="La qualité s'est jouée sur les parcours critiques des trois rôles : navigation, formulaires, états vides. Pour la démo, on suit une commande de bout en bout : le client commande, le commerçant prépare, le livreur livre. Les corrections étaient intégrées avant chaque revue, ce qui nous a évité les mauvaises surprises.">
+    <figure class="s10-photo">
+      <img src="assets/photos/courier-package.jpg" alt="Livreur en veste verte préparant un colis pour une livraison">
+      <div class="s10-photo-top anim anim-left" style="--d:.28s">
+        <div class="logo-badge sm"><img src="assets/logo-proxi.png" alt="Logo Proxi App"></div>
+        <span><i class="pulse-dot"></i> Démo</span>
+      </div>
+      <figcaption class="s10-quote">
+        <div class="s10-stats anim anim-left" style="--d:.5s">
+          <div><b>3</b><small>rôles testés</small></div>
+          <div><b>0</b><small>bloquant</small></div>
+          <div><b>1</b><small>démo guidée</small></div>
+        </div>
+      </figcaption>
+    </figure>
+
+    <div class="s10-content">
+      <header class="meta">
+        <div class="meta-left"><span class="meta-num">10</span><span class="meta-rule"></span><span class="meta-kicker">Qualité &amp; démo</span></div>
+        <div class="meta-right">
+          <div class="presenter"><span class="avatar av-leaf">ZA</span><span><b>Zakaria</b><small>Scrum Master &amp; Dev Livreur</small></span></div>
+          <img class="meta-logo" src="assets/logo-proxi.png" alt="">
+        </div>
+      </header>
+
+      <h2 class="s10-title anim" style="--d:.08s">Tester comme on livre.<br><span>Montrer comme on utilise.</span></h2>
+      <p class="s10-lead anim" style="--d:.2s">Parcours testés sur <b>trois rôles</b> : navigation, formulaires, états vides. Démo guidée : commander, préparer, livrer. Corrections intégrées avant chaque revue.</p>
+      <div class="s10-checks anim" style="--d:.3s">
+        <span><svg class="ico"><use href="#i-circle-check"/></svg>Parcours critiques</span>
+        <span><svg class="ico"><use href="#i-circle-check"/></svg>États vides &amp; formulaires</span>
+        <span><svg class="ico"><use href="#i-circle-check"/></svg>Corrections intégrées</span>
+      </div>
+
+      <div class="s10-showcase">
+        <div class="show-phone sp-left anim anim-scale" style="--d:.42s">
+          <div class="tilt"><div class="phone"><img src="assets/screens/client-tracking.png" alt="Écran de suivi de commande côté client"></div></div>
+          <div class="pin-note pin-1 anim anim-pop" style="--d:.94s"><svg class="ico"><use href="#i-map-pin"/></svg><b>Suivi en direct</b></div>
+        </div>
+        <div class="show-link anim" style="--d:.8s" aria-hidden="true"><span class="ln"></span><svg class="ico"><use href="#i-arrow-right"/></svg><span class="ln"></span></div>
+        <div class="show-phone sp-right anim anim-scale" style="--d:.56s">
+          <div class="tilt"><div class="phone"><img src="assets/screens/driver-delivery-detail.png" alt="Écran de détail d'une livraison côté livreur"></div></div>
+          <div class="pin-note pn-orange pin-2 anim anim-pop" style="--d:1.06s"><svg class="ico"><use href="#i-package"/></svg><b>Statut clair</b></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SLIDE 11 · CONCLUSION & PERSPECTIVES ============ -->
+  <section class="slide s11" data-theme="dark" data-title="Prochain arrêt : votre quartier." data-note="Pour conclure : Proxi App relie déjà trois rôles autour d'une expérience fluide, et le socle est prêt. Les prochaines étapes sont claires : paiement en ligne, géolocalisation temps réel, notifications push, puis un pilote avec de vrais commerces partenaires. Merci de votre attention, nous sommes prêts pour vos questions.">
+    <header class="meta meta-light s11-top">
+      <div class="meta-left"><span class="meta-num">11</span><span class="meta-rule"></span><span class="meta-kicker">Conclusion &amp; perspectives</span></div>
+      <div class="meta-right">
+        <div class="presenter"><span class="avatar">ZA</span><span><b>Zakaria &amp; l'équipe</b><small>Scrum Master &amp; Dev Livreur</small></span></div>
+        <img class="meta-logo" src="assets/logo-proxi.png" alt="">
+      </div>
+    </header>
+
+    <div class="s11-copy">
+      <span class="eyebrow light anim" style="--d:.08s"><span class="pulse-dot"></span> La suite</span>
+      <h2 class="s11-title anim" style="--d:.16s">Prochain arrêt :<br><span>votre quartier.</span></h2>
+      <p class="s11-lead anim" style="--d:.3s"><b>Proxi App</b> relie déjà trois rôles. Ensuite : paiement en ligne, géolocalisation temps réel, notifications push et pilote commerces partenaires.</p>
+      <div class="s11-next">
+        <div class="next-item anim" style="--d:.44s"><span class="next-ico"><svg class="ico"><use href="#i-card"/></svg></span><b>Paiement en ligne</b></div>
+        <div class="next-item anim" style="--d:.52s"><span class="next-ico"><svg class="ico"><use href="#i-navigation"/></svg></span><b>Géolocalisation temps réel</b></div>
+        <div class="next-item anim" style="--d:.6s"><span class="next-ico"><svg class="ico"><use href="#i-bell"/></svg></span><b>Notifications push</b></div>
+        <div class="next-item anim" style="--d:.68s"><span class="next-ico"><svg class="ico"><use href="#i-store"/></svg></span><b>Pilote commerces partenaires</b></div>
+      </div>
+      <div class="s11-thanks anim" style="--d:.8s">
+        <span class="thanks">Merci.</span>
+        <div class="thanks-people"><b>ELMAHI Ayyoub</b> · <b>MARDHI Ilyas</b> · <b>ZAMMOURI Zakaria</b></div>
+      </div>
+    </div>
+
+    <div class="s11-visual">
+      <div class="s11-ring"></div>
+      <div class="s11-blob"></div>
+      <figure class="s11-photo anim anim-clip" style="--d:.25s">
+        <img src="assets/photos/delivery-rider.jpg" alt="Livreur à scooter prêt à partir en livraison">
+      </figure>
+      <div class="s11-phone anim anim-scale" style="--d:.42s">
+        <div class="rot"><div class="phone"><img src="assets/screens/client-tracking.png" alt="Suivi de commande en temps réel dans Proxi App"></div></div>
+      </div>
+      <div class="float-card fc-1 anim anim-pop" style="--d:.86s"><span class="fc-ico"><svg class="ico"><use href="#i-navigation"/></svg></span><div><b>Temps réel</b></div></div>
+      <div class="float-card fc-2 anim anim-pop" style="--d:.98s"><span class="fc-ico orange"><svg class="ico"><use href="#i-leaf"/></svg></span><div><b>Pilote terrain</b></div></div>
+      <div class="s11-leaf anim anim-pop" style="--d:1.05s"><svg class="ico"><use href="#i-bike"/></svg></div>
+    </div>
+  </section>
+
+  <!-- ============ CHROME & NOTES ============ -->
+  <div class="progress" aria-hidden="true"><span id="progressFill"></span></div>
+  <div class="chrome">
+    <div class="chrome-hint" aria-hidden="true">
+      <span class="kbd">←</span><span class="kbd">→</span> naviguer
+      <span class="chrome-gap"></span><span class="kbd">N</span> notes
+      <span class="chrome-gap"></span><span class="kbd">F</span> plein écran
+    </div>
+    <div class="chrome-nav">
+      <div class="dots" id="dots" role="tablist" aria-label="Aller à la slide"></div>
+      <div class="count"><span id="curNum">01</span><i>/</i><span>11</span></div>
+    </div>
+  </div>
+  <aside class="notes-panel" id="notesPanel" aria-live="polite" aria-hidden="true">
+    <div class="notes-head"><span id="notesTitle">Notes orateur</span><span>N pour fermer</span></div>
+    <div class="notes-body" id="notesBody"></div>
+  </aside>
+
+</main>
+<script src="app.js"></script>
+</body>
+</html>
