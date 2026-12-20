@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Proxi App × Scrum — Présentation projet</title>
-  <meta name="description" content="Présentation Scrum du projet mobile Proxi App : vision, backlog, sprints, cérémonies, suivi et perspectives.">
+  <title>Proxi App × Scrum — Présentation projet (19 slides)</title>
+  <meta name="description" content="Présentation de gestion de projet Scrum pour Proxi App : projet, méthodologie, journal de bord, difficultés et apports, bilan et apprentissages.">
   <link rel="icon" type="image/png" href="assets/logo-proxi.png">
   <link rel="stylesheet" href="styles.css">
 </head>
@@ -41,7 +41,7 @@
 <main id="stage" class="stage" data-theme="dark">
 
   <!-- ============ SLIDE 1 · OUVERTURE ============ -->
-  <section class="slide s1" data-theme="dark" data-title="Proxi App — Le quartier, à portée de main." data-note="Bonjour à tous. Nous sommes Ayyoub, Ilyas et Zakaria, et nous présentons Proxi App : une marketplace mobile qui relie clients, commerçants et livreurs d'un même quartier. Nous allons vous montrer comment nous avons conduit ce projet avec Scrum, de la vision produit jusqu'à la démo.">
+  <section class="slide s1" data-theme="dark" data-title="Proxi App — Le quartier, à portée de main." data-note="Bonjour à tous. Nous sommes Ayyoub, Ilyas et Zakaria. Nous présentons Proxi App, une marketplace mobile qui relie clients, commerçants et livreurs d'un même quartier. Notre présentation suit les cinq questions du document : le projet, le choix de Scrum, notre journal de bord, les difficultés et les apports de la méthode, puis notre bilan. Chacun présente sa partie.">
     <svg class="s1-map" viewBox="0 0 1600 900" fill="none" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
       <g stroke="#FFFFFF" stroke-opacity=".085" stroke-width="1.3">
         <path d="M-40 130 C 240 110, 420 220, 700 180 S 1120 66, 1660 158"/>
@@ -73,7 +73,7 @@
           <span class="brand-sub">Projet Scrum · 2026</span>
         </div>
       </div>
-      <div class="s1-edition anim anim-right" style="--d:.15s">Dossier de projet <i></i> 11 slides</div>
+      <div class="s1-edition anim anim-right" style="--d:.15s">Dossier de projet <i></i> 19 slides</div>
     </header>
 
     <div class="s1-copy">
@@ -116,14 +116,67 @@
       <div class="s1-chipline anim" style="--d:1.15s"><svg class="ico"><use href="#i-leaf"/></svg> Client · Commerçant · Livreur</div>
     </div>
 
-    <div class="s1-foot anim" style="--d:1s"><svg class="ico"><use href="#i-arrow-right"/></svg> Faites défiler · 11 slides</div>
+    <div class="s1-foot anim" style="--d:1s"><svg class="ico"><use href="#i-arrow-right"/></svg> Faites défiler · 19 slides</div>
   </section>
 
-  <!-- ============ SLIDE 2 · VISION PRODUIT ============ -->
-  <section class="slide s2" data-theme="light" data-title="Un quartier. Une app. Trois rôles." data-note="Notre vision tient en une phrase : rapprocher les habitants des commerces de proximité. Proxi App réunit trois rôles dans une seule expérience mobile — le client commande, le commerçant pilote, le livreur exécute — avec trois principes directeurs : proximité, simplicité, confiance.">
+  <!-- ============ SLIDE 2 · PLAN / SOMMAIRE ============ -->
+  <section class="slide s-plan" data-theme="light" data-title="Cinq questions, trois voix." data-note="Notre plan suit exactement les cinq questions du document. Ayyoub présente le projet et le choix de la méthodologie. Ilyas déroule le journal de bord : rôles, backlog, planification et tableau de suivi. Zakaria poursuit avec les réunions, le suivi de l'avancement, l'adaptation de l'organisation et les difficultés. Enfin, tous les trois partagent le bilan et ce que nous ferions différemment.">
+    <header class="meta">
+      <div class="meta-left"><span class="meta-num">02</span><span class="meta-rule"></span><span class="meta-kicker">Plan de la présentation</span></div>
+      <div class="meta-right">
+        <div class="presenter"><span class="avatar">EA</span><span><b>Ayyoub</b><small>Product Owner &amp; Dev Client</small></span></div>
+        <img class="meta-logo" src="assets/logo-proxi.png" alt="">
+      </div>
+    </header>
+
+    <div class="s-plan-copy">
+      <h2 class="s-plan-title anim anim-left" style="--d:.08s">Cinq questions,<br><span>trois voix.</span></h2>
+      <p class="s-plan-lead anim anim-left" style="--d:.2s">Le plan, question par question.</p>
+      <div class="s-plan-badges anim anim-left" style="--d:.32s">
+        <span><svg class="ico"><use href="#i-clipboard"/></svg> 5 questions</span>
+        <span><svg class="ico"><use href="#i-clock"/></svg> 10–12 min</span>
+      </div>
+    </div>
+
+    <div class="s-plan-list">
+      <article class="plan-row anim anim-right" style="--d:.18s">
+        <span class="plan-no">01</span>
+        <div class="plan-main"><h3>Présentation du projet</h3><p>Objectif &amp; fonctionnalités</p></div>
+        <span class="plan-who"><span class="avatar">EA</span> Ayyoub</span>
+      </article>
+      <article class="plan-row anim anim-right" style="--d:.28s">
+        <span class="plan-no">02</span>
+        <div class="plan-main"><h3>Choix de la méthodologie</h3><p>Pourquoi Scrum</p></div>
+        <span class="plan-who"><span class="avatar">EA</span> Ayyoub</span>
+      </article>
+      <article class="plan-row plan-hi anim anim-right" style="--d:.38s">
+        <span class="plan-no">03</span>
+        <div class="plan-main"><h3>Journal de bord</h3><p>Rôles, sprints, réunions</p></div>
+        <span class="plan-who"><span class="avatar-stack"><span class="avatar av-orange">MI</span><span class="avatar av-leaf">ZA</span></span> Ilyas + Zakaria</span>
+      </article>
+      <article class="plan-row anim anim-right" style="--d:.48s">
+        <span class="plan-no">04</span>
+        <div class="plan-main"><h3>Difficultés &amp; apports</h3><p>Obstacles &amp; travail d'équipe</p></div>
+        <span class="plan-who"><span class="avatar-stack"><span class="avatar">EA</span><span class="avatar av-orange">MI</span><span class="avatar av-leaf">ZA</span></span> Zakaria + tour de table</span>
+      </article>
+      <article class="plan-row anim anim-right" style="--d:.58s">
+        <span class="plan-no">05</span>
+        <div class="plan-main"><h3>Bilan &amp; apprentissages</h3><p>Appris &amp; à refaire</p></div>
+        <span class="plan-who"><span class="avatar-stack"><span class="avatar">EA</span><span class="avatar av-orange">MI</span><span class="avatar av-leaf">ZA</span></span> Tous les trois</span>
+      </article>
+    </div>
+
+    <div class="s-plan-foot anim" style="--d:.7s">
+      <span><svg class="ico"><use href="#i-check"/></svg> Preuves : backlog, planning, burndown, captures.</span>
+      <span><b>19 slides</b> · 3 prises de parole</span>
+    </div>
+  </section>
+
+  <!-- ============ SLIDE 3 · OBJECTIF (Q1) ============ -->
+  <section class="slide s2" data-theme="light" data-title="Un quartier. Une app. Trois rôles." data-note="Question 1 du document : quel est l'objectif de l'application ? Notre Product Goal tient en une phrase : rapprocher les habitants des commerces de proximité. Proxi App réunit trois rôles dans une seule expérience mobile — le client commande, le commerçant pilote, le livreur exécute — avec trois principes directeurs : proximité, simplicité, confiance.">
     <div class="s2-grid"></div>
     <header class="meta">
-      <div class="meta-left"><span class="meta-num">02</span><span class="meta-rule"></span><span class="meta-kicker">Vision produit</span></div>
+      <div class="meta-left"><span class="meta-num">03</span><span class="meta-rule"></span><span class="meta-kicker">Q1 · Objectif du projet</span></div>
       <div class="meta-right">
         <div class="presenter"><span class="avatar">EA</span><span><b>Ayyoub</b><small>Product Owner &amp; Dev Client</small></span></div>
         <img class="meta-logo" src="assets/logo-proxi.png" alt="">
@@ -156,10 +209,10 @@
     </div>
   </section>
 
-  <!-- ============ SLIDE 3 · TROIS EXPÉRIENCES ============ -->
-  <section class="slide s3" data-theme="dark" data-title="Trois rôles, une même fluidité." data-note="Voici les trois espaces réels de l'application. Côté client, on explore les boutiques, on remplit son panier et on suit sa commande. Côté commerçant, on pilote les commandes, le catalogue et le stock. Côté livreur, on gère sa disponibilité, ses courses et ses gains. Les captures projetées sont de vraies captures de l'app.">
+  <!-- ============ SLIDE 4 · FONCTIONNALITÉS (Q1) ============ -->
+  <section class="slide s3" data-theme="dark" data-title="Trois rôles, une même fluidité." data-note="Les fonctionnalités principales se lisent sur les trois espaces réels de l'application. Côté client, on explore les boutiques, on remplit son panier et on suit sa commande. Côté commerçant, on pilote les commandes, le catalogue et le stock. Côté livreur, on gère sa disponibilité, ses courses et ses gains. Les captures projetées sont de vraies captures de l'app.">
     <header class="meta meta-light">
-      <div class="meta-left"><span class="meta-num">03</span><span class="meta-rule"></span><span class="meta-kicker">Trois expériences</span></div>
+      <div class="meta-left"><span class="meta-num">04</span><span class="meta-rule"></span><span class="meta-kicker">Q1 · Fonctionnalités principales</span></div>
       <div class="meta-right">
         <div class="presenter"><span class="avatar">EA</span><span><b>Ayyoub</b><small>Product Owner &amp; Dev Client</small></span></div>
         <img class="meta-logo" src="assets/logo-proxi.png" alt="">
@@ -199,8 +252,58 @@
     </div>
   </section>
 
-  <!-- ============ SLIDE 4 · ÉQUIPE & RÔLES ============ -->
-  <section class="slide s4" data-theme="light" data-title="Une équipe, trois casquettes." data-note="Nous avons réparti les rôles Scrum en tenant compte des modules de l'app. Je suis Product Owner et développeur client : je porte la vision et les priorités. Ilyas est développeur commerçant et référent backlog : il traduit les besoins métier en user stories. Zakaria est Scrum Master et développeur livreur : il veille au rythme, aux cérémonies et à la qualité.">
+  <!-- ============ SLIDE 5 · CHOIX DE LA MÉTHODOLOGIE (Q2) ============ -->
+  <section class="slide s-method" data-theme="light" data-title="Scrum, pour livrer par étapes." data-note="Question 2 : quelle méthodologie et pourquoi ? Nous avons choisi Scrum, une méthode agile itérative. Un cycle en V ou une cascade aurait demandé de tout spécifier avant de coder, ce qui ne collait pas à un périmètre encore ouvert. Avec Scrum, nous livrions un incrément testable toutes les deux semaines, nous montrions l'app à chaque démo et nous réajustions le backlog chaque semaine. C'était adapté à notre équipe de trois développeurs et à trois espaces à intégrer.">
+    <header class="meta">
+      <div class="meta-left"><span class="meta-num">05</span><span class="meta-rule"></span><span class="meta-kicker">Q2 · Choix de la méthodologie</span></div>
+      <div class="meta-right">
+        <div class="presenter"><span class="avatar">EA</span><span><b>Ayyoub</b><small>Product Owner &amp; Dev Client</small></span></div>
+        <img class="meta-logo" src="assets/logo-proxi.png" alt="">
+      </div>
+    </header>
+
+    <div class="s-method-head">
+      <h2 class="s-method-title anim anim-left" style="--d:.06s">Scrum, <span>pour livrer par étapes.</span></h2>
+      <p class="s-method-lead anim anim-right" style="--d:.16s">Pas tout figer : livrer, tester, ajuster.</p>
+    </div>
+
+    <div class="s-method-grid">
+      <div class="method-compare anim anim-left" style="--d:.24s">
+        <div class="compare-row compare-old">
+          <span class="compare-label">Cascade / cycle en V</span>
+          <h3>Tout spécifier avant</h3>
+          <p>Besoin figé avant de coder.</p>
+        </div>
+        <div class="compare-row compare-new">
+          <span class="compare-label">Scrum — notre choix</span>
+          <h3>Livrer, tester, ajuster</h3>
+          <p>Incrément démontrable toutes les 2 semaines.</p>
+        </div>
+        <div class="compare-foot"><svg class="ico"><use href="#i-check"/></svg> Adapté : 3 espaces, 3 devs, 6 semaines.</div>
+      </div>
+
+      <div class="method-reasons">
+        <article class="reason anim anim-right" style="--d:.32s">
+          <span class="reason-ico"><svg class="ico"><use href="#i-layers"/></svg></span>
+          <div class="reason-main"><h3>Périmètre évolutif</h3><p>Trois espaces construits par vagues.</p></div>
+          <span class="reason-no">01</span>
+        </article>
+        <article class="reason anim anim-right" style="--d:.42s">
+          <span class="reason-ico"><svg class="ico"><use href="#i-timer"/></svg></span>
+          <div class="reason-main"><h3>Retours fréquents</h3><p>Démo toutes les 2 semaines.</p></div>
+          <span class="reason-no">02</span>
+        </article>
+        <article class="reason anim anim-right" style="--d:.52s">
+          <span class="reason-ico"><svg class="ico"><use href="#i-sparkles"/></svg></span>
+          <div class="reason-main"><h3>Petite équipe</h3><p>Rôles clairs, décisions rapides.</p></div>
+          <span class="reason-no">03</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SLIDE 6 · RÔLES & TÂCHES (Q3) ============ -->
+  <section class="slide s4" data-theme="light" data-title="Une équipe, trois casquettes." data-note="Nous avons réparti les rôles Scrum en tenant compte des modules de l'app. Ayyoub est Product Owner et développeur client : il porte la vision, priorise le backlog et anime la revue de sprint. Zakaria est Scrum Master et développeur commerçant : il veille au rythme, aux cérémonies et à l'espace commerçant. Je suis développeur livreur et référent backlog : je traduis les besoins en user stories et développe le parcours livreur.">
     <figure class="s4-photo">
       <img src="assets/photos/team-whiteboard.jpg" alt="Équipe de développeurs réunie autour d'une table de travail">
       <div class="s4-photo-top anim anim-left" style="--d:.3s">
@@ -212,9 +315,9 @@
     </figure>
     <div class="s4-content">
       <header class="meta">
-        <div class="meta-left"><span class="meta-num">04</span><span class="meta-rule"></span><span class="meta-kicker">Équipe &amp; rôles Scrum</span></div>
+        <div class="meta-left"><span class="meta-num">06</span><span class="meta-rule"></span><span class="meta-kicker">Q3 · Journal de bord · Rôles</span></div>
         <div class="meta-right">
-          <div class="presenter"><span class="avatar">EA</span><span><b>Ayyoub</b><small>Product Owner &amp; Dev Client</small></span></div>
+          <div class="presenter"><span class="avatar av-orange">MI</span><span><b>Ilyas</b><small>Dev Livreur &amp; référent Backlog</small></span></div>
           <img class="meta-logo" src="assets/logo-proxi.png" alt="">
         </div>
       </header>
@@ -224,38 +327,120 @@
           <span class="rr-ico"><svg class="ico"><use href="#i-compass"/></svg></span>
           <div class="rr-main">
             <div class="rr-top"><h3>ELMAHI Ayyoub</h3><span class="rr-role">Product Owner · Dev Client</span></div>
-            <p>Vision produit, priorités et parcours client.</p>
+            <p>Vision, priorités, parcours client.</p>
           </div>
           <span class="rr-badge">01</span>
         </article>
         <article class="role-row rr-b anim anim-right" style="--d:.36s">
-          <span class="rr-ico"><svg class="ico"><use href="#i-clipboard"/></svg></span>
+          <span class="rr-ico"><svg class="ico"><use href="#i-bike"/></svg></span>
           <div class="rr-main">
-            <div class="rr-top"><h3>MARDHI Ilyas</h3><span class="rr-role">Dev Commerçant · Backlog</span></div>
-            <p>Besoins métier, user stories, catalogue.</p>
+            <div class="rr-top"><h3>MARDHI Ilyas</h3><span class="rr-role">Dev Livreur · Backlog</span></div>
+            <p>Backlog, user stories, parcours livreur.</p>
           </div>
           <span class="rr-badge">02</span>
         </article>
         <article class="role-row rr-c anim anim-right" style="--d:.48s">
           <span class="rr-ico"><svg class="ico"><use href="#i-shield"/></svg></span>
           <div class="rr-main">
-            <div class="rr-top"><h3>ZAMMOURI Zakaria</h3><span class="rr-role">Scrum Master · Dev Livreur</span></div>
-            <p>Cérémonies, flux et qualité.</p>
+            <div class="rr-top"><h3>ZAMMOURI Zakaria</h3><span class="rr-role">Scrum Master · Dev Commerçant</span></div>
+            <p>Cérémonies, flux, espace commerçant.</p>
           </div>
           <span class="rr-badge">03</span>
         </article>
       </div>
+      <div class="s4-po anim anim-right" style="--d:.62s">
+        <div class="po-head">
+          <span class="po-eyebrow">Product Owner · Scrum</span>
+          <span class="po-rule"></span>
+        </div>
+        <div class="po-tasks">
+          <div class="po-task"><span class="po-ico"><svg class="ico"><use href="#i-trend"/></svg></span><b>Vision &amp; roadmap</b></div>
+          <div class="po-task"><span class="po-ico"><svg class="ico"><use href="#i-clipboard"/></svg></span><b>Backlog priorisé</b></div>
+          <div class="po-task"><span class="po-ico"><svg class="ico"><use href="#i-sparkles"/></svg></span><b>Revue de sprint</b></div>
+        </div>
+      </div>
     </div>
   </section>
 
-  <!-- ============ SLIDE 5 · PRODUCT BACKLOG ============ -->
-  <section class="slide s5" data-theme="light" data-title="Un backlog priorisé, pas une liste de souhaits." data-note="Le backlog compte 12 user stories réparties en 4 épics, pour 58 points. Nous avons priorisé par valeur : le parcours client d'abord, puis le commerçant, le livreur et le socle technique. Chaque story est estimée en points et rattachée à un épic.">
+  <!-- ============ SLIDE 7 · RÉPARTITION DES TÂCHES (Q3) ============ -->
+  <section class="slide s7" data-theme="light" data-title="Chacun son terrain, un produit commun." data-note="La répartition suit les modules : Ayyoub prend le parcours client, Zakaria l'espace commerçant, et moi l'espace livreur avec la qualité et la démo. Les captures montrent les écrans réellement développés par chacun. On garde une revue croisée pour éviter les silos.">
+    <header class="meta">
+      <div class="meta-left"><span class="meta-num">07</span><span class="meta-rule"></span><span class="meta-kicker">Q3 · Journal de bord · Tâches</span></div>
+      <div class="meta-right">
+        <div class="presenter"><span class="avatar av-orange">MI</span><span><b>Ilyas</b><small>Dev Livreur &amp; référent Backlog</small></span></div>
+        <img class="meta-logo" src="assets/logo-proxi.png" alt="">
+      </div>
+    </header>
+
+    <div class="s7-head">
+      <h2 class="s7-title anim anim-left" style="--d:.06s">Chacun son terrain, <span>un produit commun.</span></h2>
+      <span class="s7-pill anim anim-right" style="--d:.16s"><svg class="ico"><use href="#i-layers"/></svg> 58 pts · 3 espaces</span>
+    </div>
+
+    <div class="s7-cols">
+      <article class="owner ow-forest anim" style="--d:.22s">
+        <div class="owner-top">
+          <span class="owner-no">01</span>
+          <div class="owner-id"><h3>Ayyoub</h3><p>Product Owner · Dev Client</p></div>
+          <span class="owner-pts"><b>24</b> pts</span>
+          <div class="owner-phone"><div class="rot"><div class="phone"><img src="assets/screens/client-home.png" alt="Écran d'accueil client Proxi"></div></div></div>
+        </div>
+        <div class="owner-body">
+          <ul class="owner-list">
+            <li><svg class="ico"><use href="#i-check"/></svg>Compte &amp; rôles</li>
+            <li><svg class="ico"><use href="#i-check"/></svg>Accueil</li>
+            <li><svg class="ico"><use href="#i-check"/></svg>Explorer</li>
+            <li><svg class="ico"><use href="#i-check"/></svg>Panier &amp; checkout</li>
+            <li><svg class="ico"><use href="#i-check"/></svg>Suivi commande</li>
+          </ul>
+          <div class="owner-foot"><span>5 stories</span><span class="owner-share"><i class="grow-w" style="--w:100%; --bd:.6s"></i></span></div>
+        </div>
+      </article>
+      <article class="owner ow-orange anim" style="--d:.34s">
+        <div class="owner-top">
+          <span class="owner-no">02</span>
+          <div class="owner-id"><h3>Zakaria</h3><p>Scrum Master · Dev Commerçant</p></div>
+          <span class="owner-pts"><b>18</b> pts</span>
+          <div class="owner-phone"><div class="rot"><div class="phone"><img src="assets/screens/merchant-products.png" alt="Écran produits du commerçant Proxi"></div></div></div>
+        </div>
+        <div class="owner-body">
+          <ul class="owner-list">
+            <li><svg class="ico"><use href="#i-check"/></svg>Dashboard</li>
+            <li><svg class="ico"><use href="#i-check"/></svg>Commandes</li>
+            <li><svg class="ico"><use href="#i-check"/></svg>Produits</li>
+            <li><svg class="ico"><use href="#i-check"/></svg>Stock &amp; alertes</li>
+          </ul>
+          <div class="owner-foot"><span>4 stories</span><span class="owner-share"><i class="grow-w" style="--w:75%; --bd:.72s"></i></span></div>
+        </div>
+      </article>
+      <article class="owner ow-teal anim" style="--d:.46s">
+        <div class="owner-top">
+          <span class="owner-no">03</span>
+          <div class="owner-id"><h3>Ilyas</h3><p>Dev Livreur · Backlog</p></div>
+          <span class="owner-pts"><b>16</b> pts</span>
+          <div class="owner-phone"><div class="rot"><div class="phone"><img src="assets/screens/driver-delivery-detail.png" alt="Écran détail d'une livraison Proxi"></div></div></div>
+        </div>
+        <div class="owner-body">
+          <ul class="owner-list">
+            <li><svg class="ico"><use href="#i-check"/></svg>Disponibilité</li>
+            <li><svg class="ico"><use href="#i-check"/></svg>Livraisons</li>
+            <li><svg class="ico"><use href="#i-check"/></svg>Historique</li>
+            <li><svg class="ico"><use href="#i-check"/></svg>Qualité &amp; démo</li>
+          </ul>
+          <div class="owner-foot"><span>3 stories</span><span class="owner-share"><i class="grow-w" style="--w:66.7%; --bd:.84s"></i></span></div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ============ SLIDE 8 · PRODUCT BACKLOG (Q3) ============ -->
+  <section class="slide s5" data-theme="light" data-title="Un backlog priorisé, pas une liste de souhaits." data-note="Le backlog compte 12 user stories réparties en 4 épics, pour 58 points. Nous avons priorisé par valeur : le parcours client d'abord, puis le commerçant, le livreur et le socle technique. Chaque story est estimée en points et rattachée à un épic. C'est notre preuve de planification : le backlog a servi de référence à chaque sprint.">
     <div class="s5-rail"></div>
     <div class="s5-shape"></div>
     <header class="meta">
-      <div class="meta-left"><span class="meta-num">05</span><span class="meta-rule"></span><span class="meta-kicker">Product Backlog</span></div>
+      <div class="meta-left"><span class="meta-num">08</span><span class="meta-rule"></span><span class="meta-kicker">Q3 · Journal de bord · Backlog</span></div>
       <div class="meta-right">
-        <div class="presenter"><span class="avatar av-orange">MI</span><span><b>Ilyas</b><small>Dev Commerçant &amp; référent Backlog</small></span></div>
+        <div class="presenter"><span class="avatar av-orange">MI</span><span><b>Ilyas</b><small>Dev Livreur &amp; référent Backlog</small></span></div>
         <img class="meta-logo" src="assets/logo-proxi.png" alt="">
       </div>
     </header>
@@ -306,12 +491,12 @@
     </div>
   </section>
 
-  <!-- ============ SLIDE 6 · PLANIFICATION DES SPRINTS ============ -->
+  <!-- ============ SLIDE 9 · PLANIFICATION DES SPRINTS (Q3) ============ -->
   <section class="slide s6" data-theme="dark" data-title="Trois sprints, un rythme tenu." data-note="Nous avons planifié un sprint 0 de cadrage, puis trois sprints de deux semaines. Le sprint 1 construit le socle et le parcours client, le sprint 2 outille le commerçant et le livreur, le sprint 3 est consacré au polish, aux tests et à la démo finale. Chaque sprint se termine par un incrément démontrable.">
     <header class="meta meta-light">
-      <div class="meta-left"><span class="meta-num">06</span><span class="meta-rule"></span><span class="meta-kicker">Planification des sprints</span></div>
+      <div class="meta-left"><span class="meta-num">09</span><span class="meta-rule"></span><span class="meta-kicker">Q3 · Journal de bord · Planification</span></div>
       <div class="meta-right">
-        <div class="presenter"><span class="avatar">MI</span><span><b>Ilyas</b><small>Dev Commerçant &amp; référent Backlog</small></span></div>
+        <div class="presenter"><span class="avatar">MI</span><span><b>Ilyas</b><small>Dev Livreur &amp; référent Backlog</small></span></div>
         <img class="meta-logo" src="assets/logo-proxi.png" alt="">
       </div>
     </header>
@@ -362,83 +547,61 @@
     </div>
   </section>
 
-  <!-- ============ SLIDE 7 · RÉPARTITION DES FEATURES ============ -->
-  <section class="slide s7" data-theme="light" data-title="Chacun son terrain, un produit commun." data-note="La répartition suit les modules : je prends le parcours client, Ilyas l'espace commerçant, Zakaria l'espace livreur et la qualité. Les captures montrent les écrans réellement développés par chacun. On garde une revue croisée pour éviter les silos.">
+  <!-- ============ SLIDE 10 · TABLEAU DE BORD DES TÂCHES (Q3) ============ -->
+  <section class="slide s-board" data-theme="light" data-title="Un tableau de bord, pas du vague." data-note="Voici notre tableau de suivi de sprint, la preuve que chaque tâche avait un objectif et un statut. Sprint 0 : deux jours de cadrage avec le périmètre, les rôles et le backlog. Sprint 1 : vingt points pour le socle et le parcours client. Sprint 2 : vingt-deux points pour le commerçant et le livreur. Sprint 3 : seize points pour les tests, les corrections et la démo. Bilan : 58 points livrés, 12 stories, zéro report. Le burndown était mis à jour chaque soir.">
     <header class="meta">
-      <div class="meta-left"><span class="meta-num">07</span><span class="meta-rule"></span><span class="meta-kicker">Répartition des features</span></div>
+      <div class="meta-left"><span class="meta-num">10</span><span class="meta-rule"></span><span class="meta-kicker">Q3 · Journal de bord · Tableau de suivi</span></div>
       <div class="meta-right">
-        <div class="presenter"><span class="avatar av-orange">MI</span><span><b>Ilyas</b><small>Dev Commerçant &amp; référent Backlog</small></span></div>
+        <div class="presenter"><span class="avatar av-orange">MI</span><span><b>Ilyas</b><small>Dev Livreur &amp; référent Backlog</small></span></div>
         <img class="meta-logo" src="assets/logo-proxi.png" alt="">
       </div>
     </header>
 
-    <div class="s7-head">
-      <h2 class="s7-title anim anim-left" style="--d:.06s">Chacun son terrain, <span>un produit commun.</span></h2>
-      <span class="s7-pill anim anim-right" style="--d:.16s"><svg class="ico"><use href="#i-layers"/></svg> 58 pts · 3 espaces</span>
+    <div class="s-board-head">
+      <h2 class="s-board-title anim anim-left" style="--d:.06s">Un tableau de bord, <span>pas du vague.</span></h2>
+      <p class="s-board-lead anim anim-right" style="--d:.16s">Chaque sprint : un objectif, des tâches, un statut.</p>
     </div>
 
-    <div class="s7-cols">
-      <article class="owner ow-forest anim" style="--d:.22s">
-        <div class="owner-top">
-          <span class="owner-no">01</span>
-          <div class="owner-id"><h3>Ayyoub</h3><p>Product Owner · Dev Client</p></div>
-          <span class="owner-pts"><b>24</b> pts</span>
-          <div class="owner-phone"><div class="rot"><div class="phone"><img src="assets/screens/client-home.png" alt="Écran d'accueil client Proxi"></div></div></div>
-        </div>
-        <div class="owner-body">
-          <ul class="owner-list">
-            <li><svg class="ico"><use href="#i-check"/></svg>Compte &amp; rôles</li>
-            <li><svg class="ico"><use href="#i-check"/></svg>Accueil</li>
-            <li><svg class="ico"><use href="#i-check"/></svg>Explorer</li>
-            <li><svg class="ico"><use href="#i-check"/></svg>Panier &amp; checkout</li>
-            <li><svg class="ico"><use href="#i-check"/></svg>Suivi commande</li>
-          </ul>
-          <div class="owner-foot"><span>5 stories</span><span class="owner-share"><i class="grow-w" style="--w:100%; --bd:.6s"></i></span></div>
-        </div>
-      </article>
-      <article class="owner ow-orange anim" style="--d:.34s">
-        <div class="owner-top">
-          <span class="owner-no">02</span>
-          <div class="owner-id"><h3>Ilyas</h3><p>Dev Commerçant · Backlog</p></div>
-          <span class="owner-pts"><b>18</b> pts</span>
-          <div class="owner-phone"><div class="rot"><div class="phone"><img src="assets/screens/merchant-products.png" alt="Écran produits du commerçant Proxi"></div></div></div>
-        </div>
-        <div class="owner-body">
-          <ul class="owner-list">
-            <li><svg class="ico"><use href="#i-check"/></svg>Dashboard</li>
-            <li><svg class="ico"><use href="#i-check"/></svg>Commandes</li>
-            <li><svg class="ico"><use href="#i-check"/></svg>Produits</li>
-            <li><svg class="ico"><use href="#i-check"/></svg>Stock &amp; alertes</li>
-          </ul>
-          <div class="owner-foot"><span>4 stories</span><span class="owner-share"><i class="grow-w" style="--w:75%; --bd:.72s"></i></span></div>
-        </div>
-      </article>
-      <article class="owner ow-teal anim" style="--d:.46s">
-        <div class="owner-top">
-          <span class="owner-no">03</span>
-          <div class="owner-id"><h3>Zakaria</h3><p>Scrum Master · Dev Livreur</p></div>
-          <span class="owner-pts"><b>16</b> pts</span>
-          <div class="owner-phone"><div class="rot"><div class="phone"><img src="assets/screens/driver-delivery-detail.png" alt="Écran détail d'une livraison Proxi"></div></div></div>
-        </div>
-        <div class="owner-body">
-          <ul class="owner-list">
-            <li><svg class="ico"><use href="#i-check"/></svg>Disponibilité</li>
-            <li><svg class="ico"><use href="#i-check"/></svg>Livraisons</li>
-            <li><svg class="ico"><use href="#i-check"/></svg>Historique</li>
-            <li><svg class="ico"><use href="#i-check"/></svg>Qualité &amp; démo</li>
-          </ul>
-          <div class="owner-foot"><span>3 stories</span><span class="owner-share"><i class="grow-w" style="--w:66.7%; --bd:.84s"></i></span></div>
-        </div>
-      </article>
+    <div class="s-board-panel anim" style="--d:.2s">
+      <div class="board-head"><span>Sprint</span><span>Tâches livrées</span><span>Points</span><span>Statut</span></div>
+      <div class="board-row b0 anim anim-right" style="--d:.26s">
+        <div class="board-sprint"><span class="board-badge">S0</span><div><h3>Cadrage</h3><small>2 jours</small></div></div>
+        <div class="board-tasks"><span>Périmètre</span><span>Rôles</span><span>Backlog</span></div>
+        <div class="board-pts">2 j</div>
+        <div class="board-status"><svg class="ico"><use href="#i-check"/></svg> Livré</div>
+      </div>
+      <div class="board-row b1 anim anim-right" style="--d:.34s">
+        <div class="board-sprint"><span class="board-badge">S1</span><div><h3>Socle &amp; client</h3><small>2 semaines</small></div></div>
+        <div class="board-tasks"><span>Compte &amp; rôles</span><span>Accueil</span><span>Explorer</span><span>Panier</span></div>
+        <div class="board-pts">20<small>pts</small></div>
+        <div class="board-status"><svg class="ico"><use href="#i-check"/></svg> Livré</div>
+      </div>
+      <div class="board-row b2 anim anim-right" style="--d:.42s">
+        <div class="board-sprint"><span class="board-badge">S2</span><div><h3>Commerçant &amp; livreur</h3><small>2 semaines</small></div></div>
+        <div class="board-tasks"><span>Dashboard</span><span>Commandes</span><span>Produits</span><span>Stock</span><span>Livraisons</span></div>
+        <div class="board-pts">22<small>pts</small></div>
+        <div class="board-status"><svg class="ico"><use href="#i-check"/></svg> Livré</div>
+      </div>
+      <div class="board-row b3 anim anim-right" style="--d:.5s">
+        <div class="board-sprint"><span class="board-badge">S3</span><div><h3>Qualité &amp; démo</h3><small>2 semaines</small></div></div>
+        <div class="board-tasks"><span>Tests 3 rôles</span><span>Corrections</span><span>Démo</span></div>
+        <div class="board-pts">16<small>pts</small></div>
+        <div class="board-status"><svg class="ico"><use href="#i-check"/></svg> Livré</div>
+      </div>
+    </div>
+
+    <div class="s-board-insight anim" style="--d:.62s">
+      <span><svg class="ico"><use href="#i-calendar"/></svg> Burndown mis à jour chaque soir · 12 stories</span>
+      <span><b>58 pts</b> livrés · <b>0</b> report</span>
     </div>
   </section>
 
-  <!-- ============ SLIDE 8 · CÉRÉMONIES SCRUM ============ -->
-  <section class="slide s8" data-theme="light" data-title="Un rythme hebdomadaire, pas des réunions." data-note="Le rythme de la semaine est simple et tenu. Lundi, sprint planning pour choisir et estimer. Chaque jour, un daily de 15 minutes. Le mercredi, on en profite pour réajuster le backlog. Le vendredi, revue informelle. Et en fin de sprint, démo et rétrospective. Ces rituels restent courts et utiles.">
+  <!-- ============ SLIDE 11 · RÉUNIONS / CÉRÉMONIES (Q3) ============ -->
+  <section class="slide s8" data-theme="light" data-title="Un rythme hebdomadaire, pas des réunions." data-note="Comment avons-nous organisé nos réunions ? Le rythme de la semaine est simple et tenu. Lundi, sprint planning de 45 minutes pour choisir et estimer. Mardi, mercredi et jeudi, un daily de 15 minutes ; le mercredi sert aussi à réajuster le backlog. Le vendredi, revue informelle de 20 minutes. Et en fin de sprint, démo et rétrospective. Ces rituels restent courts et utiles.">
     <header class="meta">
-      <div class="meta-left"><span class="meta-num">08</span><span class="meta-rule"></span><span class="meta-kicker">Cérémonies Scrum</span></div>
+      <div class="meta-left"><span class="meta-num">11</span><span class="meta-rule"></span><span class="meta-kicker">Q3 · Journal de bord · Réunions</span></div>
       <div class="meta-right">
-        <div class="presenter"><span class="avatar av-leaf">ZA</span><span><b>Zakaria</b><small>Scrum Master &amp; Dev Livreur</small></span></div>
+        <div class="presenter"><span class="avatar av-leaf">ZA</span><span><b>Zakaria</b><small>Scrum Master &amp; Dev Commerçant</small></span></div>
         <img class="meta-logo" src="assets/logo-proxi.png" alt="">
       </div>
     </header>
@@ -495,12 +658,12 @@
     </div>
   </section>
 
-  <!-- ============ SLIDE 9 · SUIVI, BURNDOWN & OBSTACLES ============ -->
-  <section class="slide s9" data-theme="light" data-title="Mesurer, anticiper, débloquer." data-note="Pour piloter, trois signaux simples. Le burndown du sprint 3 est mis à jour chaque soir : 16 points engagés, 16 livrés. La vélocité progresse de 20 à 22 points, puis 16 sur le sprint de finition, soit 58 points au total. Trois obstacles ont été levés : le setup Expo, les données de démo et l'accès multi-rôles.">
+  <!-- ============ SLIDE 12 · SUIVI, BURNDOWN & OBSTACLES (Q3) ============ -->
+  <section class="slide s9" data-theme="light" data-title="Mesurer, anticiper, débloquer." data-note="Pour piloter, trois signaux simples. Le burndown du sprint 3 est mis à jour chaque soir : 16 points engagés, 16 livrés. La vélocité a été de 20 points, puis 22, puis 16 sur le sprint de finition, soit 58 points au total. Trois obstacles ont été levés : le setup Expo, les données de démo et l'accès multi-rôles.">
     <header class="meta">
-      <div class="meta-left"><span class="meta-num">09</span><span class="meta-rule"></span><span class="meta-kicker">Suivi &amp; obstacles</span></div>
+      <div class="meta-left"><span class="meta-num">12</span><span class="meta-rule"></span><span class="meta-kicker">Q3 · Journal de bord · Suivi</span></div>
       <div class="meta-right">
-        <div class="presenter"><span class="avatar av-leaf">ZA</span><span><b>Zakaria</b><small>Scrum Master &amp; Dev Livreur</small></span></div>
+        <div class="presenter"><span class="avatar av-leaf">ZA</span><span><b>Zakaria</b><small>Scrum Master &amp; Dev Commerçant</small></span></div>
         <img class="meta-logo" src="assets/logo-proxi.png" alt="">
       </div>
     </header>
@@ -591,8 +754,56 @@
     </div>
   </section>
 
-  <!-- ============ SLIDE 10 · QUALITÉ, TESTS & DÉMO ============ -->
-  <section class="slide s10" data-theme="light" data-title="Tester comme on livre. Montrer comme on utilise." data-note="La qualité s'est jouée sur les parcours critiques des trois rôles : navigation, formulaires, états vides. Pour la démo, on suit une commande de bout en bout : le client commande, le commerçant prépare, le livreur livre. Les corrections étaient intégrées avant chaque revue, ce qui nous a évité les mauvaises surprises.">
+  <!-- ============ SLIDE 13 · ADAPTATION DE L'ORGANISATION (Q3) ============ -->
+  <section class="slide s-adapt" data-theme="dark" data-title="On a ajusté le cap en route." data-note="Comment avons-nous adapté notre organisation au cours du projet ? Trois décisions concrètes. D'abord, nous avons ajouté un sprint 0 de deux jours pour cadrer le périmètre, les rôles et le backlog avant de coder. Ensuite, le mercredi est devenu notre point de réajustement du backlog avec les retours de la semaine. Enfin, nous avons allégé le sprint 3 à seize points pour garder du temps aux tests, aux corrections et à la démo. Résultat : trois sprints sur trois livrés, zéro report.">
+    <header class="meta meta-light">
+      <div class="meta-left"><span class="meta-num">13</span><span class="meta-rule"></span><span class="meta-kicker">Q3 · Journal de bord · Adaptation</span></div>
+      <div class="meta-right">
+        <div class="presenter"><span class="avatar av-leaf">ZA</span><span><b>Zakaria</b><small>Scrum Master &amp; Dev Commerçant</small></span></div>
+        <img class="meta-logo" src="assets/logo-proxi.png" alt="">
+      </div>
+    </header>
+
+    <div class="s-adapt-head">
+      <h2 class="s-adapt-title anim anim-left" style="--d:.06s">On a ajusté <span>le cap en route.</span></h2>
+      <p class="s-adapt-lead anim anim-left" style="--d:.16s">Trois ajustements concrets.</p>
+    </div>
+
+    <div class="s-adapt-cards">
+      <article class="adapt-card anim" style="--d:.24s">
+        <div class="adapt-top">
+          <span class="adapt-ico"><svg class="ico"><use href="#i-calendar"/></svg></span>
+          <span class="adapt-no">01</span>
+        </div>
+        <h3>Sprint 0 ajouté</h3>
+        <p>2 jours de cadrage avant de coder.</p>
+      </article>
+      <article class="adapt-card anim" style="--d:.36s">
+        <div class="adapt-top">
+          <span class="adapt-ico"><svg class="ico"><use href="#i-clipboard"/></svg></span>
+          <span class="adapt-no">02</span>
+        </div>
+        <h3>Mercredi = backlog</h3>
+        <p>Priorités réajustées chaque semaine.</p>
+      </article>
+      <article class="adapt-card anim" style="--d:.48s">
+        <div class="adapt-top">
+          <span class="adapt-ico"><svg class="ico"><use href="#i-shield"/></svg></span>
+          <span class="adapt-no">03</span>
+        </div>
+        <h3>Sprint 3 allégé</h3>
+        <p>16 pts pour tests, polish, démo.</p>
+      </article>
+    </div>
+
+    <div class="s-adapt-foot anim" style="--d:.64s">
+      <span><svg class="ico"><use href="#i-circle-check"/></svg> Résultat : <b>3/3</b> sprints livrés, <b>0</b> report.</span>
+      <span><svg class="ico"><use href="#i-sparkles"/></svg> La méthode s'adapte au réel.</span>
+    </div>
+  </section>
+
+  <!-- ============ SLIDE 14 · QUALITÉ, TESTS & DÉMO (Q3) ============ -->
+  <section class="slide s10" data-theme="light" data-title="Tester comme on livre. Montrer comme on utilise." data-note="La qualité s'est jouée sur les parcours critiques des trois rôles : navigation, formulaires, états vides. Pour la démo, on suit une commande de bout en bout : le client commande, le commerçant prépare, le livreur livre. Les écrans du commerçant et du livreur montrent ce flux en direct. Les corrections étaient intégrées avant chaque revue, ce qui nous a évité les mauvaises surprises.">
     <figure class="s10-photo">
       <img src="assets/photos/courier-package.jpg" alt="Livreur en veste verte préparant un colis pour une livraison">
       <div class="s10-photo-top anim anim-left" style="--d:.28s">
@@ -610,9 +821,9 @@
 
     <div class="s10-content">
       <header class="meta">
-        <div class="meta-left"><span class="meta-num">10</span><span class="meta-rule"></span><span class="meta-kicker">Qualité &amp; démo</span></div>
+        <div class="meta-left"><span class="meta-num">14</span><span class="meta-rule"></span><span class="meta-kicker">Q3 · Journal de bord · Qualité &amp; démo</span></div>
         <div class="meta-right">
-          <div class="presenter"><span class="avatar av-leaf">ZA</span><span><b>Zakaria</b><small>Scrum Master &amp; Dev Livreur</small></span></div>
+          <div class="presenter"><span class="avatar av-leaf">ZA</span><span><b>Zakaria</b><small>Scrum Master &amp; Dev Commerçant</small></span></div>
           <img class="meta-logo" src="assets/logo-proxi.png" alt="">
         </div>
       </header>
@@ -627,8 +838,8 @@
 
       <div class="s10-showcase">
         <div class="show-phone sp-left anim anim-scale" style="--d:.42s">
-          <div class="tilt"><div class="phone"><img src="assets/screens/client-tracking.png" alt="Écran de suivi de commande côté client"></div></div>
-          <div class="pin-note pin-1 anim anim-pop" style="--d:.94s"><svg class="ico"><use href="#i-map-pin"/></svg><b>Suivi en direct</b></div>
+          <div class="tilt"><div class="phone"><img src="assets/screens/merchant-orders.png" alt="Écran des commandes du commerçant Proxi"></div></div>
+          <div class="pin-note pin-1 anim anim-pop" style="--d:.94s"><svg class="ico"><use href="#i-store"/></svg><b>Commande prête</b></div>
         </div>
         <div class="show-link anim" style="--d:.8s" aria-hidden="true"><span class="ln"></span><svg class="ico"><use href="#i-arrow-right"/></svg><span class="ln"></span></div>
         <div class="show-phone sp-right anim anim-scale" style="--d:.56s">
@@ -639,12 +850,200 @@
     </div>
   </section>
 
-  <!-- ============ SLIDE 11 · CONCLUSION & PERSPECTIVES ============ -->
+  <!-- ============ SLIDE 15 · DIFFICULTÉS & RÉPONSES (Q4) ============ -->
+  <section class="slide s-diff" data-theme="light" data-title="Trois obstacles, trois réponses Scrum." data-note="Question 4 : quelles difficultés avons-nous rencontrées, et comment la méthode nous a-t-elle aidés ? Chacun présente l'obstacle qu'il a le plus vécu. Ayyoub : l'accès multi-rôles, car il fallait tester client, commerçant et livreur sans conflit ; Scrum nous a fait garder une revue croisée et des tests sur les trois rôles. Ilyas : les données de démo, nécessaires pour montrer des parcours crédibles ; elles ont été traitées comme des stories dédiées, validées en revue. Zakaria : le setup Expo, qu'il fallait stabiliser avant de coder ; le sprint 0 de cadrage et le daily ont permis de débloquer vite.">
+    <header class="meta">
+      <div class="meta-left"><span class="meta-num">15</span><span class="meta-rule"></span><span class="meta-kicker">Q4 · Difficultés &amp; réponses</span></div>
+      <div class="meta-right">
+        <div class="presenter"><span class="avatar-stack"><span class="avatar">EA</span><span class="avatar av-orange">MI</span><span class="avatar av-leaf">ZA</span></span><span><b>Tour de table</b><small>Une difficulté par membre</small></span></div>
+        <img class="meta-logo" src="assets/logo-proxi.png" alt="">
+      </div>
+    </header>
+
+    <div class="s-diff-head">
+      <h2 class="s-diff-title anim anim-left" style="--d:.06s">Trois obstacles, <span>trois réponses Scrum.</span></h2>
+    </div>
+
+    <div class="s-diff-cards">
+      <article class="diff-card anim" style="--d:.2s">
+        <div class="diff-who"><span class="avatar">EA</span><div><b>Ayyoub</b><small>Product Owner · Dev Client</small></div></div>
+        <span class="diff-ico"><svg class="ico"><use href="#i-route"/></svg></span>
+        <h3>Accès multi-rôles</h3>
+        <div class="diff-resp">
+          <span><svg class="ico"><use href="#i-circle-check"/></svg> Réponse Scrum</span>
+          <p>Revue croisée, tests sur les 3 rôles.</p>
+        </div>
+      </article>
+      <article class="diff-card anim" style="--d:.32s">
+        <div class="diff-who"><span class="avatar av-orange">MI</span><div><b>Ilyas</b><small>Dev Livreur · Backlog</small></div></div>
+        <span class="diff-ico"><svg class="ico"><use href="#i-layers"/></svg></span>
+        <h3>Données de démo</h3>
+        <div class="diff-resp">
+          <span><svg class="ico"><use href="#i-circle-check"/></svg> Réponse Scrum</span>
+          <p>Stories dédiées, validées en revue.</p>
+        </div>
+      </article>
+      <article class="diff-card anim" style="--d:.44s">
+        <div class="diff-who"><span class="avatar av-leaf">ZA</span><div><b>Zakaria</b><small>Scrum Master · Dev Commerçant</small></div></div>
+        <span class="diff-ico"><svg class="ico"><use href="#i-alert"/></svg></span>
+        <h3>Setup Expo</h3>
+        <div class="diff-resp">
+          <span><svg class="ico"><use href="#i-circle-check"/></svg> Réponse Scrum</span>
+          <p>Sprint 0 de cadrage, daily.</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ============ SLIDE 16 · APPORTS DE LA MÉTHODOLOGIE (Q4) ============ -->
+  <section class="slide s-gain" data-theme="dark" data-title="Ce que Scrum a changé pour l'équipe." data-note="Qu'a apporté Scrum à notre organisation et à notre travail d'équipe ? Trois choses. Un cap clair : chaque lundi, le backlog priorisé disait quoi faire. Des blocages levés vite : le daily de quinze minutes suffisait pour isoler l'obstacle et s'y attaquer. Et moins de silos : la revue croisée entre les trois espaces nous a obligés à regarder le produit ensemble. Au final, 58 points livrés, trois sprints sur trois, zéro report.">
+    <header class="meta meta-light">
+      <div class="meta-left"><span class="meta-num">16</span><span class="meta-rule"></span><span class="meta-kicker">Q4 · Apports de la méthodologie</span></div>
+      <div class="meta-right">
+        <div class="presenter"><span class="avatar av-leaf">ZA</span><span><b>Zakaria</b><small>Scrum Master &amp; Dev Commerçant</small></span></div>
+        <img class="meta-logo" src="assets/logo-proxi.png" alt="">
+      </div>
+    </header>
+
+    <div class="s-gain-head">
+      <h2 class="s-gain-title anim anim-left" style="--d:.06s">Ce que Scrum a <span>changé pour l'équipe.</span></h2>
+    </div>
+
+    <div class="s-gain-grid">
+      <article class="gain-card anim" style="--d:.22s">
+        <span class="gain-ico"><svg class="ico"><use href="#i-compass"/></svg></span>
+        <h3>Un cap clair</h3>
+        <p>Chaque lundi, le backlog dit quoi faire.</p>
+      </article>
+      <article class="gain-card anim" style="--d:.34s">
+        <span class="gain-ico"><svg class="ico"><use href="#i-timer"/></svg></span>
+        <h3>Des blocages levés vite</h3>
+        <p>Le daily de 15 minutes isole l'obstacle.</p>
+      </article>
+      <article class="gain-card anim" style="--d:.46s">
+        <span class="gain-ico"><svg class="ico"><use href="#i-layers"/></svg></span>
+        <h3>Moins de silos</h3>
+        <p>La revue croisée relie les trois espaces.</p>
+      </article>
+    </div>
+
+    <div class="s-gain-foot anim" style="--d:.62s">
+      <span><svg class="ico"><use href="#i-circle-check"/></svg> <b>58 pts</b> livrés · <b>3/3</b> sprints · <b>0</b> report</span>
+      <span><svg class="ico"><use href="#i-sparkles"/></svg> Une équipe plus autonome.</span>
+    </div>
+  </section>
+
+  <!-- ============ SLIDE 17 · BILAN PAR MEMBRE (Q5) ============ -->
+  <section class="slide s-bilan" data-theme="light" data-title="Ce que chacun retient." data-note="Question 5 : qu'avons-nous appris de cette expérience ? Chacun répond. Ayyoub : j'ai appris à prioriser par valeur et pas par envie, et à défendre un backlog devant l'équipe. Ilyas : j'ai appris à découper un besoin en stories estimables et à tenir une planification réaliste. Zakaria : j'ai appris qu'un rituel court et tenu vaut mieux qu'une longue réunion, et j'ai développé l'animation et le suivi d'équipe.">
+    <header class="meta">
+      <div class="meta-left"><span class="meta-num">17</span><span class="meta-rule"></span><span class="meta-kicker">Q5 · Bilan &amp; apprentissages</span></div>
+      <div class="meta-right">
+        <div class="presenter"><span class="avatar-stack"><span class="avatar">EA</span><span class="avatar av-orange">MI</span><span class="avatar av-leaf">ZA</span></span><span><b>Tous les trois</b><small>Bilan par membre</small></span></div>
+        <img class="meta-logo" src="assets/logo-proxi.png" alt="">
+      </div>
+    </header>
+
+    <div class="s-bilan-head">
+      <h2 class="s-bilan-title anim anim-left" style="--d:.06s">Ce que chacun <span>retient.</span></h2>
+      <p class="s-bilan-lead anim anim-right" style="--d:.16s">Trois rôles, trois apprentissages.</p>
+    </div>
+
+    <div class="s-bilan-cols">
+      <article class="bilan-card bc-forest anim" style="--d:.22s">
+        <div class="bilan-top">
+          <div class="bilan-id"><span class="avatar">EA</span><div><h3>Ayyoub</h3><p>Product Owner · Dev Client</p></div></div>
+        </div>
+        <div class="bilan-body">
+          <div class="bilan-block">
+            <span class="bilan-lab"><svg class="ico"><use href="#i-sparkles"/></svg> Appris</span>
+            <p>Prioriser par valeur, pas par envie.</p>
+          </div>
+          <div class="bilan-block">
+            <span class="bilan-lab"><svg class="ico"><use href="#i-trend"/></svg> Compétence</span>
+            <p>Backlog &amp; arbitrage produit.</p>
+          </div>
+        </div>
+      </article>
+      <article class="bilan-card bc-teal anim" style="--d:.34s">
+        <div class="bilan-top">
+          <div class="bilan-id"><span class="avatar">MI</span><div><h3>Ilyas</h3><p>Dev Livreur · référent Backlog</p></div></div>
+        </div>
+        <div class="bilan-body">
+          <div class="bilan-block">
+            <span class="bilan-lab"><svg class="ico"><use href="#i-sparkles"/></svg> Appris</span>
+            <p>Découper en stories estimables.</p>
+          </div>
+          <div class="bilan-block">
+            <span class="bilan-lab"><svg class="ico"><use href="#i-trend"/></svg> Compétence</span>
+            <p>Estimation &amp; planification.</p>
+          </div>
+        </div>
+      </article>
+      <article class="bilan-card bc-orange anim" style="--d:.46s">
+        <div class="bilan-top">
+          <div class="bilan-id"><span class="avatar">ZA</span><div><h3>Zakaria</h3><p>Scrum Master · Dev Commerçant</p></div></div>
+        </div>
+        <div class="bilan-body">
+          <div class="bilan-block">
+            <span class="bilan-lab"><svg class="ico"><use href="#i-sparkles"/></svg> Appris</span>
+            <p>Des rituels courts et utiles.</p>
+          </div>
+          <div class="bilan-block">
+            <span class="bilan-lab"><svg class="ico"><use href="#i-trend"/></svg> Compétence</span>
+            <p>Animation &amp; suivi d'équipe.</p>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ============ SLIDE 18 · SI C'ÉTAIT À REFAIRE (Q5) ============ -->
+  <section class="slide s-redo" data-theme="light" data-title="Si c'était à refaire…" data-note="Si nous devions recommencer, que ferions-nous différemment ? Chacun a un engagement concret. Ayyoub : tester les trois rôles dès le sprint 1, pour valider le parcours complet plus tôt. Ilyas : préparer les données de démo dès le sprint 0, pour ne pas les improviser en fin de cycle. Zakaria : garder une marge sur le sprint de finition, car nous avons appris qu'il faut du temps pour les tests, les corrections et la démo. Même méthode, meilleur tempo.">
+    <header class="meta">
+      <div class="meta-left"><span class="meta-num">18</span><span class="meta-rule"></span><span class="meta-kicker">Q5 · Ce que nous ferions autrement</span></div>
+      <div class="meta-right">
+        <div class="presenter"><span class="avatar-stack"><span class="avatar">EA</span><span class="avatar av-orange">MI</span><span class="avatar av-leaf">ZA</span></span><span><b>Tous les trois</b><small>Si c'était à refaire</small></span></div>
+        <img class="meta-logo" src="assets/logo-proxi.png" alt="">
+      </div>
+    </header>
+
+    <div class="s-redo-head">
+      <h2 class="s-redo-title anim anim-left" style="--d:.06s">Si c'était <span>à refaire…</span></h2>
+      <p class="s-redo-lead anim anim-right" style="--d:.16s">Trois gestes simples, tirés de nos obstacles.</p>
+    </div>
+
+    <div class="s-redo-list">
+      <article class="redo-row anim anim-right" style="--d:.22s">
+        <div class="redo-who"><span class="avatar">EA</span><div><b>Ayyoub</b><small>Product Owner · Dev Client</small></div></div>
+        <span class="redo-ico"><svg class="ico"><use href="#i-route"/></svg></span>
+        <div class="redo-main"><h3>Tester les 3 rôles dès le Sprint 1.</h3></div>
+        <span class="redo-tag">Accès multi-rôles</span>
+      </article>
+      <article class="redo-row anim anim-right" style="--d:.34s">
+        <div class="redo-who"><span class="avatar av-orange">MI</span><div><b>Ilyas</b><small>Dev Livreur · référent Backlog</small></div></div>
+        <span class="redo-ico"><svg class="ico"><use href="#i-layers"/></svg></span>
+        <div class="redo-main"><h3>Préparer les données de démo au Sprint 0.</h3></div>
+        <span class="redo-tag">Données de démo</span>
+      </article>
+      <article class="redo-row anim anim-right" style="--d:.46s">
+        <div class="redo-who"><span class="avatar av-leaf">ZA</span><div><b>Zakaria</b><small>Scrum Master · Dev Commerçant</small></div></div>
+        <span class="redo-ico"><svg class="ico"><use href="#i-calendar"/></svg></span>
+        <div class="redo-main"><h3>Garder une marge sur le sprint de finition.</h3></div>
+        <span class="redo-tag">Sprint 3 allégé</span>
+      </article>
+    </div>
+
+    <div class="s-redo-foot anim" style="--d:.62s">
+      <svg class="ico"><use href="#i-sparkles"/></svg> Même méthode, meilleur tempo.
+    </div>
+  </section>
+
+  <!-- ============ SLIDE 19 · CONCLUSION & PERSPECTIVES ============ -->
   <section class="slide s11" data-theme="dark" data-title="Prochain arrêt : votre quartier." data-note="Pour conclure : Proxi App relie déjà trois rôles autour d'une expérience fluide, et le socle est prêt. Les prochaines étapes sont claires : paiement en ligne, géolocalisation temps réel, notifications push, puis un pilote avec de vrais commerces partenaires. Merci de votre attention, nous sommes prêts pour vos questions.">
     <header class="meta meta-light s11-top">
-      <div class="meta-left"><span class="meta-num">11</span><span class="meta-rule"></span><span class="meta-kicker">Conclusion &amp; perspectives</span></div>
+      <div class="meta-left"><span class="meta-num">19</span><span class="meta-rule"></span><span class="meta-kicker">Conclusion &amp; perspectives</span></div>
       <div class="meta-right">
-        <div class="presenter"><span class="avatar">ZA</span><span><b>Zakaria &amp; l'équipe</b><small>Scrum Master &amp; Dev Livreur</small></span></div>
+        <div class="presenter"><span class="avatar-stack"><span class="avatar">EA</span><span class="avatar av-orange">MI</span><span class="avatar av-leaf">ZA</span></span><span><b>L'équipe</b><small>Ayyoub · Ilyas · Zakaria</small></span></div>
         <img class="meta-logo" src="assets/logo-proxi.png" alt="">
       </div>
     </header>
@@ -690,7 +1089,7 @@
     </div>
     <div class="chrome-nav">
       <div class="dots" id="dots" role="tablist" aria-label="Aller à la slide"></div>
-      <div class="count"><span id="curNum">01</span><i>/</i><span>11</span></div>
+      <div class="count"><span id="curNum">01</span><i>/</i><span id="totalNum">19</span></div>
     </div>
   </div>
   <aside class="notes-panel" id="notesPanel" aria-live="polite" aria-hidden="true">

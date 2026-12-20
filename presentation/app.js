@@ -7,6 +7,8 @@
   var total = slides.length;
   var dotsWrap = document.getElementById('dots');
   var curNum = document.getElementById('curNum');
+  var totalNum = document.getElementById('totalNum');
+  if (totalNum) totalNum.textContent = String(total).padStart(2, '0');
   var progressFill = document.getElementById('progressFill');
   var notesPanel = document.getElementById('notesPanel');
   var notesBody = document.getElementById('notesBody');

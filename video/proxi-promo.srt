@@ -1,0 +1,88 @@
+1
+00:00:00,420 --> 00:00:01,491
+Proxi.
+
+2
+00:00:02,021 --> 00:00:04,120
+La livraison locale, autrement.
+
+3
+00:00:05,130 --> 00:00:06,680
+Trouver un commerce de quartier
+
+4
+00:00:06,680 --> 00:00:07,692
+et commander localement
+
+5
+00:00:07,692 --> 00:00:09,299
+prend parfois trop de temps.
+
+6
+00:00:09,628 --> 00:00:11,495
+Proxi simplifie tout ça.
+
+7
+00:00:13,080 --> 00:00:15,718
+Côté client, découvrez les commerces autour de vous
+
+8
+00:00:15,718 --> 00:00:17,280
+et explorez leurs produits.
+
+9
+00:00:17,905 --> 00:00:19,000
+Ajoutez au panier,
+
+10
+00:00:19,230 --> 00:00:21,312
+validez votre commande en quelques étapes
+
+11
+00:00:21,480 --> 00:00:24,300
+puis suivez son avancement en toute simplicité.
+
+12
+00:00:25,130 --> 00:00:27,897
+Et parce que Proxi est un écosystème complet :
+
+13
+00:00:27,959 --> 00:00:30,479
+le commerçant reçoit et prépare la commande,
+
+14
+00:00:30,577 --> 00:00:33,180
+tandis que le livreur consulte les courses disponibles
+
+15
+00:00:33,180 --> 00:00:34,789
+et gère ses livraisons.
+
+16
+00:00:35,080 --> 00:00:35,941
+Simple.
+
+17
+00:00:36,080 --> 00:00:36,941
+Proche.
+
+18
+00:00:37,080 --> 00:00:37,930
+Rapide.
+
+19
+00:00:37,930 --> 00:00:39,110
+Trois espaces connectés,
+
+20
+00:00:39,275 --> 00:00:40,360
+une seule expérience,
+
+21
+00:00:40,503 --> 00:00:42,030
+pensée pour votre quotidien.
+
+22
+00:00:42,030 --> 00:00:44,860
+Proxi, vos commerces à portée de main.
+

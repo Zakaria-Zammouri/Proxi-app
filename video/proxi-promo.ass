@@ -1,0 +1,36 @@
+[Script Info]
+Title: Proxi - La livraison locale, autrement.
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Manrope,46,&H00FFFFFF,&H00FFFFFF,&H2E1E0310,&H2E1E0310,-1,0,0,0,100,100,0,0,1,2.4,0,2,90,90,118,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.42,0:00:01.49,Sub,,0,0,0,,{\fad(120,90)}Proxi.
+Dialogue: 0,0:00:02.02,0:00:04.12,Sub,,0,0,0,,{\fad(120,90)}La livraison locale, {\c&H5CB2FF&}autrement{\c&HFFFFFF&}.
+Dialogue: 0,0:00:05.13,0:00:06.68,Sub,,0,0,0,,{\fad(120,90)}Trouver un {\c&H5CB2FF&}commerce{\c&HFFFFFF&} {\c&H5CB2FF&}de{\c&HFFFFFF&} {\c&H5CB2FF&}quartier{\c&HFFFFFF&}
+Dialogue: 0,0:00:06.68,0:00:07.69,Sub,,0,0,0,,{\fad(120,90)}et commander {\c&H5CB2FF&}localement{\c&HFFFFFF&}
+Dialogue: 0,0:00:07.69,0:00:09.30,Sub,,0,0,0,,{\fad(120,90)}prend parfois {\c&H5CB2FF&}trop{\c&HFFFFFF&} {\c&H5CB2FF&}de{\c&HFFFFFF&} {\c&H5CB2FF&}temps{\c&HFFFFFF&}.
+Dialogue: 0,0:00:09.63,0:00:11.50,Sub,,0,0,0,,{\fad(120,90)}Proxi {\c&H5CB2FF&}simplifie{\c&HFFFFFF&} {\c&H5CB2FF&}tout{\c&HFFFFFF&} {\c&H5CB2FF&}ça{\c&HFFFFFF&}.
+Dialogue: 0,0:00:13.08,0:00:15.72,Sub,,0,0,0,,{\fad(120,90)}Côté client, découvrez\Nles {\c&H5CB2FF&}commerces{\c&HFFFFFF&} autour de vous
+Dialogue: 0,0:00:15.72,0:00:17.28,Sub,,0,0,0,,{\fad(120,90)}et explorez leurs {\c&H5CB2FF&}produits{\c&HFFFFFF&}.
+Dialogue: 0,0:00:17.90,0:00:19.00,Sub,,0,0,0,,{\fad(120,90)}Ajoutez au {\c&H5CB2FF&}panier{\c&HFFFFFF&},
+Dialogue: 0,0:00:19.23,0:00:21.31,Sub,,0,0,0,,{\fad(120,90)}validez votre {\c&H5CB2FF&}commande{\c&HFFFFFF&}\Nen quelques étapes
+Dialogue: 0,0:00:21.48,0:00:24.30,Sub,,0,0,0,,{\fad(120,90)}puis suivez son {\c&H5CB2FF&}avancement{\c&HFFFFFF&}\Nen toute simplicité.
+Dialogue: 0,0:00:25.13,0:00:27.90,Sub,,0,0,0,,{\fad(120,90)}Et parce que {\c&H5CB2FF&}Proxi{\c&HFFFFFF&} est\Nun {\c&H5CB2FF&}écosystème{\c&HFFFFFF&} complet :
+Dialogue: 0,0:00:27.96,0:00:30.48,Sub,,0,0,0,,{\fad(120,90)}le {\c&H5CB2FF&}commerçant{\c&HFFFFFF&} reçoit\Net prépare la commande,
+Dialogue: 0,0:00:30.58,0:00:33.18,Sub,,0,0,0,,{\fad(120,90)}tandis que le {\c&H5CB2FF&}livreur{\c&HFFFFFF&} consulte\Nles courses disponibles
+Dialogue: 0,0:00:33.18,0:00:34.79,Sub,,0,0,0,,{\fad(120,90)}et gère ses {\c&H5CB2FF&}livraisons{\c&HFFFFFF&}.
+Dialogue: 0,0:00:35.08,0:00:35.94,Sub,,0,0,0,,{\fad(120,90)}{\c&H5CB2FF&}Simple{\c&HFFFFFF&}.
+Dialogue: 0,0:00:36.08,0:00:36.94,Sub,,0,0,0,,{\fad(120,90)}{\c&H5CB2FF&}Proche{\c&HFFFFFF&}.
+Dialogue: 0,0:00:37.08,0:00:37.93,Sub,,0,0,0,,{\fad(120,90)}{\c&H5CB2FF&}Rapide{\c&HFFFFFF&}.
+Dialogue: 0,0:00:37.93,0:00:39.11,Sub,,0,0,0,,{\fad(120,90)}Trois espaces {\c&H5CB2FF&}connectés{\c&HFFFFFF&},
+Dialogue: 0,0:00:39.28,0:00:40.36,Sub,,0,0,0,,{\fad(120,90)}une seule {\c&H5CB2FF&}expérience{\c&HFFFFFF&},
+Dialogue: 0,0:00:40.50,0:00:42.03,Sub,,0,0,0,,{\fad(120,90)}pensée pour votre {\c&H5CB2FF&}quotidien{\c&HFFFFFF&}.
+Dialogue: 0,0:00:42.03,0:00:44.86,Sub,,0,0,0,,{\fad(120,90)}Proxi, vos commerces\Nà {\c&H5CB2FF&}portée{\c&HFFFFFF&} {\c&H5CB2FF&}de{\c&HFFFFFF&} {\c&H5CB2FF&}main{\c&HFFFFFF&}.
