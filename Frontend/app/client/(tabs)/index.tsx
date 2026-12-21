@@ -8,7 +8,7 @@ import {
   StyleSheet,
 } from "react-native";
 import { router } from "expo-router";
-import { MapPin, ChevronDown, Bell, ShoppingBag } from "lucide-react-native";
+import { MapPin, ChevronDown, Bell, ShoppingBag } from "@/components/proxi/icons";
 import { COLORS, RADIUS, SPACING } from "@/lib/theme";
 import { useCart } from "@/features/clients/context/CartContext";
 import {
@@ -126,7 +126,7 @@ export default function ClientHomeScreen() {
             {categories.map((category) => (
               <CategoryItem
                 key={category.id}
-                emoji={category.emoji}
+                icon={category.icon}
                 name={category.name}
                 active={activeCategory === category.id}
                 onPress={() => setActiveCategory(category.id)}

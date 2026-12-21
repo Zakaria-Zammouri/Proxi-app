@@ -1,6 +1,7 @@
 import { useMemo, useState } from "react";
 import {
   Alert,
+  Image,
   View,
   Text,
   ScrollView,
@@ -19,7 +20,7 @@ import {
   ChevronRight,
   Plus,
   Tag,
-} from "lucide-react-native";
+} from "@/components/proxi/icons";
 
 import { COLORS, RADIUS, SPACING, SHADOWS } from "@/lib/theme";
 import { PressableScale } from "@/components/proxi";
@@ -39,6 +40,7 @@ export default function StoreDetailsScreen() {
   const [activeCategory, setActiveCategory] = useState("all");
 
   const store = stores.find((item) => item.id === String(id));
+  const StoreHeroIcon = store?.icon;
 
   const storeProducts = useMemo(
     () => products.filter((product) => product.storeId === String(id)),
@@ -190,7 +192,11 @@ export default function StoreDetailsScreen() {
               </Text>
             </View>
 
-            <Text style={styles.heroEmoji}>{store.emoji}</Text>
+            <View style={styles.heroIconBadge}>
+              {StoreHeroIcon ? (
+                <StoreHeroIcon size={26} color={COLORS.brand.primary} />
+              ) : null}
+            </View>
           </View>
 
           <View style={styles.heroBottom}>
@@ -322,6 +328,7 @@ export default function StoreDetailsScreen() {
 
             {storeCategories.map((category) => {
               const active = activeCategory === category.id;
+              const CategoryIcon = category.icon;
 
               return (
                 <Pressable
@@ -332,9 +339,12 @@ export default function StoreDetailsScreen() {
                     active && styles.categoryChipActive,
                   ]}
                 >
-                  <Text style={styles.categoryChipEmoji}>
-                    {category.emoji}
-                  </Text>
+                  <CategoryIcon
+                    size={13}
+                    color={
+                      active ? COLORS.brand.primary : COLORS.text.secondary
+                    }
+                  />
                   <Text
                     style={[
                       styles.categoryChipText,
@@ -368,9 +378,11 @@ export default function StoreDetailsScreen() {
                       { backgroundColor: product.color },
                     ]}
                   >
-                    <Text style={styles.productEmoji}>
-                      {product.emoji}
-                    </Text>
+                    <Image
+                      source={product.image}
+                      style={styles.productPhoto}
+                      resizeMode="cover"
+                    />
 
                     {product.oldPrice ? (
                       <View style={styles.promoBadge}>
@@ -554,8 +566,13 @@ const styles = StyleSheet.create({
     fontSize: 11,
     fontWeight: "700",
   },
-  heroEmoji: {
-    fontSize: 58,
+  heroIconBadge: {
+    width: 54,
+    height: 54,
+    borderRadius: 18,
+    backgroundColor: "#FFFFFF",
+    alignItems: "center",
+    justifyContent: "center",
   },
   heroBottom: {
     gap: 5,
@@ -704,9 +721,6 @@ const styles = StyleSheet.create({
     backgroundColor: COLORS.brand.primary,
     borderColor: COLORS.brand.primary,
   },
-  categoryChipEmoji: {
-    fontSize: 14,
-  },
   categoryChipText: {
     color: COLORS.text.secondary,
     fontSize: 12,
@@ -739,9 +753,11 @@ const styles = StyleSheet.create({
     alignItems: "center",
     justifyContent: "center",
     position: "relative",
+    overflow: "hidden",
   },
-  productEmoji: {
-    fontSize: 55,
+  productPhoto: {
+    width: "100%",
+    height: "100%",
   },
   promoBadge: {
     position: "absolute",

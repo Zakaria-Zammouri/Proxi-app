@@ -17,12 +17,14 @@ import {
   Phone,
   LockKeyhole,
   Check,
-} from "lucide-react-native";
+} from "@/components/proxi/icons";
 import { COLORS, RADIUS, SPACING } from "@/lib/theme";
 import { ProxiButton, ProxiInput } from "@/components/proxi";
 import { ROLES, ROLE_ROUTES, type UserRole } from "@/features/auth/roles";
+import { useSafeAreaInsets } from "react-native-safe-area-context";
 
 export default function SignupScreen() {
+  const insets = useSafeAreaInsets();
   const [nom, setNom] = useState("");
   const [prenom, setPrenom] = useState("");
   const [email, setEmail] = useState("");
@@ -89,7 +91,13 @@ export default function SignupScreen() {
       behavior={Platform.OS === "ios" ? "padding" : undefined}
     >
       <ScrollView
-        contentContainerStyle={styles.content}
+        contentContainerStyle={[
+          styles.content,
+          {
+            paddingTop: insets.top + 12,
+            paddingBottom: insets.bottom + 24,
+          },
+        ]}
         keyboardShouldPersistTaps="handled"
         showsVerticalScrollIndicator={false}
       >
@@ -267,8 +275,8 @@ const styles = StyleSheet.create({
   content: {
     flexGrow: 1,
     paddingHorizontal: 22,
-    paddingTop: 45,
-    paddingBottom: 35,
+    paddingTop: 12,
+    paddingBottom: 24,
   },
   backButton: {
     width: 45,

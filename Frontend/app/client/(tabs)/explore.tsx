@@ -67,7 +67,7 @@ export default function ExploreScreen() {
             {categories.map((category) => (
               <CategoryItem
                 key={category.id}
-                emoji={category.emoji}
+                icon={category.icon}
                 name={category.name}
                 active={activeCategory === category.id}
                 onPress={() => setActiveCategory(category.id)}

@@ -8,7 +8,7 @@ import {
   StyleSheet,
   type TextInputProps,
 } from "react-native";
-import { Eye, EyeOff } from "lucide-react-native";
+import { Eye, EyeOff } from "@/components/proxi/icons";
 import { COLORS, RADIUS, SPACING } from "@/lib/theme";
 
 type ProxiInputProps = TextInputProps & {

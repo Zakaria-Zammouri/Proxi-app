@@ -18,10 +18,11 @@ import {
   MapPin,
   ShieldCheck,
   Clock3,
-} from "lucide-react-native";
+} from "@/components/proxi/icons";
 
 import { COLORS, RADIUS, SHADOWS } from "@/lib/theme";
 import { ProxiButton } from "@/components/proxi";
+import { useSafeAreaInsets } from "react-native-safe-area-context";
 
 const FEATURES = [
   {
@@ -48,10 +49,18 @@ const ROLES = [
 ];
 
 export default function HomeScreen() {
+  const insets = useSafeAreaInsets();
+
   return (
     <ScrollView
       style={styles.screen}
-      contentContainerStyle={styles.content}
+      contentContainerStyle={[
+        styles.content,
+        {
+          paddingTop: insets.top + 20,
+          paddingBottom: insets.bottom + 24,
+        },
+      ]}
       showsVerticalScrollIndicator={false}
     >
       <View style={styles.header}>
@@ -216,8 +225,8 @@ const styles = StyleSheet.create({
 
   content: {
     paddingHorizontal: 22,
-    paddingTop: 48,
-    paddingBottom: 30,
+    paddingTop: 20,
+    paddingBottom: 24,
   },
 
   header: {

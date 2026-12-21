@@ -1,7 +1,8 @@
 import { useCallback, useState } from "react";
-import { Alert, Linking, Pressable, ScrollView, StyleSheet, Text, View } from "react-native";
+import { Alert, Image, Linking, Pressable, ScrollView, StyleSheet, Text, View } from "react-native";
 import { Stack, useFocusEffect, useLocalSearchParams, useRouter } from "expo-router";
-import { ArrowLeft, CheckCircle2, MapPin, Navigation, Package, Phone, Store, UserRound, XCircle } from "lucide-react-native";
+import { useSafeAreaInsets } from "react-native-safe-area-context";
+import { ArrowLeft, CheckCircle2, MapPin, Navigation, Package, Phone, Store, UserRound, XCircle } from "@/components/proxi/icons";
 import { COLORS, RADIUS, SPACING } from "@/lib/theme";
 import { getDeliveryById, updateDeliveryStatus } from "@/features/livreur/data/mockDeliveries";
 import type { Delivery, DeliveryStatus } from "@/features/livreur/types/deliveries";
@@ -17,6 +18,7 @@ const nextStep: Partial<Record<DeliveryStatus, { status: DeliveryStatus; label: 
 export default function DeliveryDetailsScreen() {
   const { id } = useLocalSearchParams<{ id: string }>();
   const router = useRouter();
+  const insets = useSafeAreaInsets();
   const [delivery, setDelivery] = useState<Delivery | undefined>(getDeliveryById(String(id)));
 
   useFocusEffect(useCallback(() => { setDelivery(getDeliveryById(String(id))); }, [id]));
@@ -55,7 +57,7 @@ export default function DeliveryDetailsScreen() {
   return (
     <>
       <Stack.Screen options={{ headerShown: false }} />
-      <ScrollView style={styles.screen} contentContainerStyle={styles.content}>
+      <ScrollView style={styles.screen} contentContainerStyle={[styles.content, { paddingTop: insets.top + SPACING.md, paddingBottom: insets.bottom + 32 }]}>
         <Pressable style={styles.backButton} onPress={() => router.back()}><ArrowLeft size={19} color={COLORS.text.primary} /><Text style={styles.backText}>Retour aux livraisons</Text></Pressable>
         <View style={styles.heading}><View style={styles.headingCopy}><Text style={styles.eyebrow}>DÉTAIL DE LA COMMANDE</Text><Text style={styles.reference}>{delivery.reference}</Text></View><StatusPill status={delivery.status} /></View>
 
@@ -82,7 +84,20 @@ export default function DeliveryDetailsScreen() {
         <SurfaceCard>
           <View style={styles.cardHeading}><Package size={18} color={COLORS.brand.primary} /><Text style={styles.cardTitle}>Articles commandés</Text></View>
           {delivery.items.map((item, index) => (
-            <View key={`${item.name}-${index}`} style={styles.itemRow}><View style={styles.itemCopy}><Text style={styles.itemName}>{item.name}</Text><Text style={styles.mutedText}>Quantité : {item.quantity}</Text></View><Text style={styles.itemPrice}>{item.quantity * item.price} MAD</Text></View>
+            <View key={`${item.name}-${index}`} style={styles.itemRow}>
+              {item.image ? (
+                <Image source={item.image} style={styles.itemImage} resizeMode="cover" />
+              ) : (
+                <View style={[styles.itemImage, styles.itemImageFallback]}>
+                  <Package size={18} color={COLORS.text.secondary} />
+                </View>
+              )}
+              <View style={styles.itemCopy}>
+                <Text style={styles.itemName}>{item.name}</Text>
+                <Text style={styles.mutedText}>Quantité : {item.quantity}</Text>
+              </View>
+              <Text style={styles.itemPrice}>{item.quantity * item.price} MAD</Text>
+            </View>
           ))}
           <View style={styles.separator} />
           <View style={styles.totalRow}><Text style={styles.mutedText}>Sous-total articles</Text><Text style={styles.mutedText}>{delivery.total - delivery.deliveryFee} MAD</Text></View>
@@ -110,7 +125,7 @@ export default function DeliveryDetailsScreen() {
 
 const styles = StyleSheet.create({
   screen: { flex: 1, backgroundColor: COLORS.background.light },
-  content: { padding: SPACING.lg, paddingTop: SPACING.md, paddingBottom: 48 },
+  content: { padding: SPACING.lg, paddingTop: SPACING.md, paddingBottom: 32 },
   notFound: { flex: 1, alignItems: "center", justifyContent: "center", backgroundColor: COLORS.background.light },
   notFoundText: { color: COLORS.text.primary, fontWeight: "700" },
   backButton: { flexDirection: "row", alignItems: "center", gap: 8, paddingVertical: SPACING.sm, marginBottom: SPACING.lg },
@@ -127,6 +142,8 @@ const styles = StyleSheet.create({
   callButton: { flexDirection: "row", alignItems: "center", gap: 8, alignSelf: "flex-start", paddingHorizontal: 12, paddingVertical: 9, borderRadius: RADIUS.md, backgroundColor: COLORS.brand.primaryLight, marginTop: SPACING.md },
   callText: { color: COLORS.brand.primary, fontSize: 11, fontWeight: "800" },
   itemRow: { flexDirection: "row", justifyContent: "space-between", alignItems: "center", gap: 10, paddingVertical: 10 },
+  itemImage: { width: 44, height: 44, borderRadius: 12, overflow: "hidden" },
+  itemImageFallback: { alignItems: "center", justifyContent: "center", backgroundColor: COLORS.brand.primaryLight },
   itemCopy: { flex: 1 },
   itemName: { color: COLORS.text.primary, fontSize: 12, fontWeight: "700", marginBottom: 3 },
   itemPrice: { color: COLORS.text.primary, fontSize: 12, fontWeight: "700" },

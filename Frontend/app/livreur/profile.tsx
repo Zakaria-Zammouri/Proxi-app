@@ -1,7 +1,8 @@
 import type { ReactNode } from "react";
 import { ScrollView, StyleSheet, Text, View, Pressable } from "react-native";
 import { useRouter } from "expo-router";
-import { Bike, ChevronRight, Clock3, Mail, MapPin, Package, Phone, ShieldCheck, Star, UserRound } from "lucide-react-native";
+import { useSafeAreaInsets } from "react-native-safe-area-context";
+import { Bike, ChevronRight, Clock3, Mail, MapPin, Package, Phone, ShieldCheck, Star, UserRound } from "@/components/proxi/icons";
 import { COLORS, RADIUS, SPACING } from "@/lib/theme";
 import { getDeliveries } from "@/features/livreur/data/mockDeliveries";
 import { getDriverAvailability } from "@/features/livreur/data/driverState";
@@ -9,12 +10,13 @@ import { ScreenTitle, SurfaceCard } from "@/features/livreur/components/LivreurU
 
 export default function LivreurProfile() {
   const router = useRouter();
+  const insets = useSafeAreaInsets();
   const deliveries = getDeliveries();
   const completed = deliveries.filter((item) => item.status === "delivered").length;
   const available = getDriverAvailability();
 
   return (
-    <ScrollView style={styles.screen} contentContainerStyle={styles.content}>
+    <ScrollView style={styles.screen} contentContainerStyle={[styles.content, { paddingTop: insets.top + SPACING.md, paddingBottom: insets.bottom + 32 }]}>
       <ScreenTitle eyebrow="Compte" title="Mon profil" subtitle="Vos informations personnelles et votre activité." />
       <View style={styles.profileHero}>
         <View style={styles.avatar}><UserRound size={38} color={COLORS.brand.primary} /></View>
@@ -55,7 +57,7 @@ function InfoRow({ icon, label, value }: { icon: ReactNode; label: string; value
 
 const styles = StyleSheet.create({
   screen: { flex: 1, backgroundColor: COLORS.background.light },
-  content: { padding: SPACING.lg, paddingTop: SPACING.xl, paddingBottom: 48 },
+  content: { padding: SPACING.lg, paddingTop: SPACING.md, paddingBottom: 32 },
   profileHero: { alignItems: "center", backgroundColor: COLORS.surface.light, borderRadius: RADIUS.xl, padding: SPACING.xl, marginBottom: SPACING.xl },
   avatar: { width: 82, height: 82, borderRadius: 28, backgroundColor: COLORS.brand.primaryLight, alignItems: "center", justifyContent: "center" },
   name: { color: COLORS.text.primary, fontSize: 20, fontWeight: "900", marginTop: SPACING.md },

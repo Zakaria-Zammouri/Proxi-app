@@ -1,3 +1,5 @@
+import type { ImageSourcePropType } from "react-native";
+
 export type DeliveryStatus =
   | "new"
   | "accepted"
@@ -12,7 +14,12 @@ export type Delivery = {
   customer: { name: string; phone: string };
   pickup: { name: string; address: string };
   destination: { address: string; city: string };
-  items: { name: string; quantity: number; price: number }[];
+  items: {
+    name: string;
+    quantity: number;
+    price: number;
+    image?: ImageSourcePropType;
+  }[];
   total: number;
   deliveryFee: number;
   status: DeliveryStatus;

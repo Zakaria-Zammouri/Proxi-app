@@ -2,13 +2,16 @@
 import {
   View,
   Text,
+  Image,
   Pressable,
   TextInput,
   StyleSheet,
   type ViewStyle,
 } from "react-native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
-import { Search, MapPin, Star, Clock, ChevronRight } from "lucide-react-native";
+import type { ComponentType } from "react";
+import { Search, MapPin, Star, Clock, ChevronRight } from "@/components/proxi/icons";
+import type { IconProps } from "@/components/proxi/icons";
 import { COLORS, RADIUS, SPACING, SHADOWS } from "@/lib/theme";
 import { PressableScale } from "@/components/proxi";
 import type { Product, Store } from "../data/mockData";
@@ -73,12 +76,12 @@ export function SearchBar({
 }
 
 export function CategoryItem({
-  emoji,
+  icon: Icon,
   name,
   active = false,
   onPress,
 }: {
-  emoji: string;
+  icon: ComponentType<IconProps>;
   name: string;
   active?: boolean;
   onPress?: () => void;
@@ -88,7 +91,10 @@ export function CategoryItem({
       onPress={onPress}
       style={[styles.categoryItem, active && styles.categoryItemActive]}
     >
-      <Text style={styles.categoryEmoji}>{emoji}</Text>
+      <Icon
+        size={22}
+        color={active ? COLORS.brand.primary : COLORS.text.secondary}
+      />
       <Text
         style={[
           styles.categoryName,
@@ -110,10 +116,12 @@ export function StoreCard({
   onPress?: () => void;
   style?: ViewStyle;
 }) {
+  const StoreIcon = store.icon;
+
   return (
     <PressableScale onPress={onPress} style={[styles.storeCard, style]}>
       <View style={[styles.storeImage, { backgroundColor: store.color }]}>
-        <Text style={styles.storeEmoji}>{store.emoji}</Text>
+        <StoreIcon size={32} color={COLORS.brand.primary} />
         {!store.isOpen && (
           <View style={styles.closedOverlay}>
             <Text style={styles.closedText}>Fermé</Text>
@@ -154,7 +162,11 @@ export function ProductCard({
   return (
     <PressableScale onPress={onPress} style={styles.productCard}>
       <View style={[styles.productImage, { backgroundColor: product.color }]}>
-        <Text style={styles.productEmoji}>{product.emoji}</Text>
+        <Image
+          source={product.image}
+          style={styles.productPhoto}
+          resizeMode="cover"
+        />
         {product.oldPrice ? (
           <View style={styles.discountBadge}>
             <Text style={styles.discountText}>Promo</Text>
@@ -255,9 +267,6 @@ const styles = StyleSheet.create({
     backgroundColor: COLORS.brand.primaryLight,
     borderColor: COLORS.brand.primary,
   },
-  categoryEmoji: {
-    fontSize: 25,
-  },
   categoryName: {
     fontSize: 11,
     color: COLORS.text.secondary,
@@ -285,9 +294,6 @@ const styles = StyleSheet.create({
     alignItems: "center",
     justifyContent: "center",
     overflow: "hidden",
-  },
-  storeEmoji: {
-    fontSize: 35,
   },
   storeInfo: {
     flex: 1,
@@ -348,9 +354,11 @@ const styles = StyleSheet.create({
     height: 126,
     alignItems: "center",
     justifyContent: "center",
+    overflow: "hidden",
   },
-  productEmoji: {
-    fontSize: 54,
+  productPhoto: {
+    width: "100%",
+    height: "100%",
   },
   discountBadge: {
     position: "absolute",

@@ -10,12 +10,14 @@ import {
   ScrollView,
   Alert,
 } from "react-native";
-import { ArrowLeft, Mail, LockKeyhole, ShoppingBag } from "lucide-react-native";
+import { ArrowLeft, Mail, LockKeyhole, ShoppingBag } from "@/components/proxi/icons";
 import { COLORS, RADIUS, SPACING } from "@/lib/theme";
 import { ProxiButton, ProxiInput } from "@/components/proxi";
+import { useSafeAreaInsets } from "react-native-safe-area-context";
 import { ROLES, ROLE_ROUTES, type UserRole } from "@/features/auth/roles";
 
 export default function LoginScreen() {
+  const insets = useSafeAreaInsets();
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
   const [role, setRole] = useState<UserRole>("Client");
@@ -47,7 +49,13 @@ export default function LoginScreen() {
       behavior={Platform.OS === "ios" ? "padding" : undefined}
     >
       <ScrollView
-        contentContainerStyle={styles.content}
+        contentContainerStyle={[
+          styles.content,
+          {
+            paddingTop: insets.top + 16,
+            paddingBottom: insets.bottom + 24,
+          },
+        ]}
         keyboardShouldPersistTaps="handled"
         showsVerticalScrollIndicator={false}
       >
@@ -163,8 +171,8 @@ const styles = StyleSheet.create({
   content: {
     flexGrow: 1,
     paddingHorizontal: 24,
-    paddingTop: 55,
-    paddingBottom: 35,
+    paddingTop: 16,
+    paddingBottom: 24,
   },
   backButton: {
     width: 45,

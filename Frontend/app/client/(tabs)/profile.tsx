@@ -16,7 +16,7 @@ import {
   ChevronRight,
   LogOut,
   Settings,
-} from "lucide-react-native";
+} from "@/components/proxi/icons";
 import { COLORS, RADIUS, SPACING } from "@/lib/theme";
 import { PressableScale } from "@/components/proxi";
 import { ClientScreen } from "@/features/clients/components/ClientUI";

@@ -8,7 +8,7 @@ import {
 } from "react-native";
 import { router, useLocalSearchParams } from "expo-router";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
-import { ArrowLeft, Check, Clock } from "lucide-react-native";
+import { ArrowLeft, Check, Clock, ShoppingBag } from "@/components/proxi/icons";
 
 import { COLORS, RADIUS, SPACING } from "@/lib/theme";
 import { PressableScale } from "@/components/proxi";
@@ -103,7 +103,7 @@ export default function TrackingScreen() {
     : undefined;
 
   const storeName = order ? order.storeName : demoOrder!.store;
-  const storeEmoji = order ? store?.emoji ?? "🛍️" : demoOrder!.emoji;
+  const StoreIcon = order ? store?.icon ?? ShoppingBag : demoOrder!.icon;
   const subtitle = order
     ? formatOrderDate(order.createdAt)
     : demoOrder!.date;
@@ -139,7 +139,7 @@ export default function TrackingScreen() {
         <View style={styles.orderCard}>
           <View style={styles.orderTop}>
             <View style={styles.storeIcon}>
-              <Text style={styles.storeEmoji}>{storeEmoji}</Text>
+              <StoreIcon size={24} color={COLORS.brand.primary} />
             </View>
 
             <View style={styles.orderInfo}>
@@ -315,9 +315,6 @@ const styles = StyleSheet.create({
     backgroundColor: COLORS.background.light,
     alignItems: "center",
     justifyContent: "center",
-  },
-  storeEmoji: {
-    fontSize: 25,
   },
   orderInfo: {
     flex: 1,

@@ -1,8 +1,9 @@
 import { useMemo, useState } from "react";
 import { Pressable, ScrollView, StyleSheet, Text, TextInput, View } from "react-native";
 import { useFocusEffect, useRouter } from "expo-router";
+import { useSafeAreaInsets } from "react-native-safe-area-context";
 import { useCallback } from "react";
-import { ChevronRight, MapPin, Package, Search, X } from "lucide-react-native";
+import { ChevronRight, MapPin, Package, Search, X } from "@/components/proxi/icons";
 import { COLORS, RADIUS, SPACING } from "@/lib/theme";
 import { getDeliveries } from "@/features/livreur/data/mockDeliveries";
 import type { Delivery, DeliveryStatus } from "@/features/livreur/types/deliveries";
@@ -19,6 +20,7 @@ const filters: { key: Filter; label: string }[] = [
 
 export default function DeliveriesScreen() {
   const router = useRouter();
+  const insets = useSafeAreaInsets();
   const [filter, setFilter] = useState<Filter>("all");
   const [query, setQuery] = useState("");
   const [deliveries, setDeliveries] = useState<Delivery[]>(getDeliveries());
@@ -46,7 +48,7 @@ export default function DeliveriesScreen() {
   };
 
   return (
-    <ScrollView style={styles.screen} contentContainerStyle={styles.content} keyboardShouldPersistTaps="handled">
+    <ScrollView style={styles.screen} contentContainerStyle={[styles.content, { paddingTop: insets.top + SPACING.md, paddingBottom: insets.bottom + 32 }]} keyboardShouldPersistTaps="handled">
       <ScreenTitle eyebrow="Gestion" title="Mes livraisons" subtitle={`${deliveries.length} commande(s) dans votre espace`} />
       <View style={styles.searchBox}>
         <Search size={18} color={COLORS.text.secondary} />
@@ -83,7 +85,7 @@ function DeliveryCard({ delivery, onPress }: { delivery: Delivery; onPress: () =
 
 const styles = StyleSheet.create({
   screen: { flex: 1, backgroundColor: COLORS.background.light },
-  content: { padding: SPACING.lg, paddingTop: SPACING.xl, paddingBottom: 48 },
+  content: { padding: SPACING.lg, paddingTop: SPACING.md, paddingBottom: 32 },
   searchBox: { flexDirection: "row", alignItems: "center", gap: 9, backgroundColor: COLORS.surface.light, borderRadius: RADIUS.md, paddingHorizontal: SPACING.md, minHeight: 48, marginBottom: SPACING.md },
   searchInput: { flex: 1, color: COLORS.text.primary, fontSize: 13, paddingVertical: 10 },
   filters: { gap: 7, paddingBottom: SPACING.md },

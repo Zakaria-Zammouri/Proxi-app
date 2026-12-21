@@ -1,5 +1,6 @@
 import { useMemo } from "react";
 import {
+  Image,
   Pressable,
   ScrollView,
   StyleSheet,
@@ -13,7 +14,7 @@ import {
   MapPin,
   ShoppingBag,
   Wallet,
-} from "lucide-react-native";
+} from "@/components/proxi/icons";
 
 import { COLORS, RADIUS, SHADOWS, SPACING } from "@/lib/theme";
 import { PressableScale } from "@/components/proxi";
@@ -79,7 +80,7 @@ export default function OrderDetailsScreen() {
     : undefined;
 
   const storeName = order ? order.storeName : demoOrder!.store;
-  const storeEmoji = order ? store?.emoji ?? "🛍️" : demoOrder!.emoji;
+  const StoreIcon = order ? store?.icon ?? ShoppingBag : demoOrder!.icon;
   const createdAtLabel = order
     ? formatOrderDate(order.createdAt)
     : demoOrder!.date;
@@ -110,7 +111,7 @@ export default function OrderDetailsScreen() {
         <View style={styles.orderCard}>
           <View style={styles.orderTop}>
             <View style={styles.storeIcon}>
-              <Text style={styles.storeEmoji}>{storeEmoji}</Text>
+              <StoreIcon size={24} color={COLORS.brand.primary} />
             </View>
 
             <View style={styles.orderInfo}>
@@ -152,9 +153,11 @@ export default function OrderDetailsScreen() {
                         { backgroundColor: product.color },
                       ]}
                     >
-                      <Text style={styles.itemEmoji}>
-                        {product.emoji}
-                      </Text>
+                      <Image
+                        source={product.image}
+                        style={styles.itemPhoto}
+                        resizeMode="cover"
+                      />
                     </View>
 
                     <View style={styles.itemInfo}>
@@ -352,9 +355,6 @@ const styles = StyleSheet.create({
     alignItems: "center",
     justifyContent: "center",
   },
-  storeEmoji: {
-    fontSize: 27,
-  },
   orderInfo: {
     flex: 1,
     gap: 3,
@@ -421,9 +421,11 @@ const styles = StyleSheet.create({
     borderRadius: RADIUS.md,
     alignItems: "center",
     justifyContent: "center",
+    overflow: "hidden",
   },
-  itemEmoji: {
-    fontSize: 23,
+  itemPhoto: {
+    width: "100%",
+    height: "100%",
   },
   itemInfo: {
     flex: 1,

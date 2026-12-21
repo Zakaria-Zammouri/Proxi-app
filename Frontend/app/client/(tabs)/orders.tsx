@@ -5,7 +5,7 @@ import {
   StyleSheet,
 } from "react-native";
 import { router } from "expo-router";
-import { Clock, PackageCheck } from "lucide-react-native";
+import { Clock, PackageCheck, ShoppingBag } from "@/components/proxi/icons";
 
 import { COLORS, RADIUS, SPACING } from "@/lib/theme";
 import { PressableScale } from "@/components/proxi";
@@ -59,6 +59,7 @@ export default function OrdersScreen() {
 
         {orders.map((order) => {
           const store = stores.find((item) => item.id === order.storeId);
+          const StoreIcon = store?.icon ?? ShoppingBag;
           const statusColors = ORDER_STATUS_COLORS[order.status];
           const articleCount = order.items.reduce(
             (count, item) => count + item.quantity,
@@ -75,9 +76,7 @@ export default function OrdersScreen() {
             >
               <View style={styles.orderTop}>
                 <View style={styles.storeIcon}>
-                  <Text style={styles.storeEmoji}>
-                    {store?.emoji ?? "🛍️"}
-                  </Text>
+                  <StoreIcon size={24} color={COLORS.brand.primary} />
                 </View>
 
                 <View style={styles.orderInfo}>
@@ -120,18 +119,21 @@ export default function OrdersScreen() {
           );
         })}
 
-        {demoOrders.map((order) => (
-          <PressableScale
-            key={order.id}
-            onPress={() => openOrder(order.id)}
-            style={styles.orderCard}
-            accessibilityRole="button"
-            accessibilityLabel={`Voir la commande ${order.id}`}
-          >
-            <View style={styles.orderTop}>
-              <View style={styles.storeIcon}>
-                <Text style={styles.storeEmoji}>{order.emoji}</Text>
-              </View>
+        {demoOrders.map((order) => {
+          const OrderIcon = order.icon;
+
+          return (
+            <PressableScale
+              key={order.id}
+              onPress={() => openOrder(order.id)}
+              style={styles.orderCard}
+              accessibilityRole="button"
+              accessibilityLabel={`Voir la commande ${order.id}`}
+            >
+              <View style={styles.orderTop}>
+                <View style={styles.storeIcon}>
+                  <OrderIcon size={24} color={COLORS.brand.primary} />
+                </View>
 
               <View style={styles.orderInfo}>
                 <Text style={styles.storeName}>{order.store}</Text>
@@ -169,8 +171,9 @@ export default function OrdersScreen() {
                 <Text style={styles.orderActionText}>Voir détails</Text>
               </View>
             </View>
-          </PressableScale>
-        ))}
+            </PressableScale>
+          );
+        })}
       </ScrollView>
     </ClientScreen>
   );
@@ -251,9 +254,6 @@ const styles = StyleSheet.create({
     backgroundColor: COLORS.background.light,
     alignItems: "center",
     justifyContent: "center",
-  },
-  storeEmoji: {
-    fontSize: 25,
   },
   orderInfo: {
     flex: 1,

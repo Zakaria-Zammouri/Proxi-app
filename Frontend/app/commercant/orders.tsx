@@ -12,9 +12,10 @@ import {
 
 import AsyncStorage from "@react-native-async-storage/async-storage";
 
-import { ArrowLeft, Package } from "lucide-react-native";
+import { ArrowLeft, Package } from "@/components/proxi/icons";
 
 import { useRouter, useFocusEffect } from "expo-router";
+import { useSafeAreaInsets } from "react-native-safe-area-context";
 
 import OrderCard from "@/features/commercant/components/OrderCard";
 
@@ -36,6 +37,7 @@ const isPendingOrder = (status: OrderStatus) =>
 
 export default function OrdersScreen() {
   const router = useRouter();
+  const insets = useSafeAreaInsets();
 
   const [orders, setOrders] = useState<Order[]>(initialOrders);
 
@@ -307,7 +309,13 @@ export default function OrdersScreen() {
     <View style={styles.screen}>
       <ScrollView
         showsVerticalScrollIndicator={false}
-        contentContainerStyle={styles.content}
+        contentContainerStyle={[
+          styles.content,
+          {
+            paddingTop: insets.top + 16,
+            paddingBottom: insets.bottom + 24,
+          },
+        ]}
       >
         {/* HEADER */}
         <Pressable
@@ -498,8 +506,8 @@ const styles = StyleSheet.create({
 
   content: {
     paddingHorizontal: 22,
-    paddingTop: 48,
-    paddingBottom: 30,
+    paddingTop: 16,
+    paddingBottom: 24,
   },
 
   loadingContainer: {

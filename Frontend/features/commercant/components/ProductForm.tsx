@@ -1,4 +1,5 @@
 import { useEffect, useState } from "react";
+import { useSafeAreaInsets } from "react-native-safe-area-context";
 
 import {
   View,
@@ -8,11 +9,12 @@ import {
   Image,
   Alert,
   ScrollView,
+  type ImageSourcePropType,
 } from "react-native";
 
 import * as ImagePicker from "expo-image-picker";
 
-import { Package, Camera, ImagePlus } from "lucide-react-native";
+import { Package, Camera, ImagePlus } from "@/components/proxi/icons";
 
 import { ProxiInput } from "@/components/proxi";
 import { COLORS, RADIUS } from "@/lib/theme";
@@ -30,11 +32,12 @@ export default function ProductForm({
   onSave,
   onCancel,
 }: ProductFormProps) {
+  const insets = useSafeAreaInsets();
   const [name, setName] = useState("");
   const [description, setDescription] = useState("");
   const [price, setPrice] = useState("");
   const [category, setCategory] = useState("");
-  const [image, setImage] = useState("");
+  const [image, setImage] = useState<ImageSourcePropType | null>(null);
   const [stock, setStock] = useState("");
   const [available, setAvailable] = useState(true);
 
@@ -52,7 +55,7 @@ export default function ProductForm({
       setDescription("");
       setPrice("");
       setCategory("");
-      setImage("");
+      setImage(null);
       setStock("");
       setAvailable(true);
     }
@@ -92,7 +95,7 @@ export default function ProductForm({
 
         const mimeType = asset.mimeType || "image/jpeg";
 
-        setImage(`data:${mimeType};base64,${asset.base64}`);
+        setImage({ uri: `data:${mimeType};base64,${asset.base64}` });
       }
     } catch (error) {
       console.log("Erreur sélection image :", error);
@@ -140,7 +143,10 @@ export default function ProductForm({
   return (
     <ScrollView
       style={styles.container}
-      contentContainerStyle={styles.content}
+      contentContainerStyle={[
+        styles.content,
+        { paddingBottom: insets.bottom + 40 },
+      ]}
       showsVerticalScrollIndicator={false}
       keyboardShouldPersistTaps="handled"
     >
@@ -206,14 +212,14 @@ export default function ProductForm({
           {image ? (
             <View style={styles.previewContainer}>
               <Image
-                source={{ uri: image }}
+                source={image}
                 style={styles.preview}
                 resizeMode="cover"
               />
 
               <Pressable
                 style={styles.removeImageButton}
-                onPress={() => setImage("")}
+                onPress={() => setImage(null)}
               >
                 <Text style={styles.removeImageText}>
                   Supprimer l'image
@@ -286,7 +292,7 @@ const styles = StyleSheet.create({
   },
 
   content: {
-    paddingBottom: 40,
+    paddingBottom: 24,
   },
 
   formHeader: {

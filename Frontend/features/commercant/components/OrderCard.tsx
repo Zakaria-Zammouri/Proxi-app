@@ -7,7 +7,7 @@ import {
   TouchableOpacity,
 } from "react-native";
 
-import { Calendar, ChevronDown, ChevronUp } from "lucide-react-native";
+import { Calendar, ChevronDown, ChevronUp } from "@/components/proxi/icons";
 
 import type { Order, OrderStatus } from "../data/ordersData";
 

@@ -11,6 +11,7 @@ import {
 } from "react-native";
 
 import AsyncStorage from "@react-native-async-storage/async-storage";
+import { useSafeAreaInsets } from "react-native-safe-area-context";
 
 import {
   ArrowLeft,
@@ -20,7 +21,7 @@ import {
   SearchX,
   Trash,
   X,
-} from "lucide-react-native";
+} from "@/components/proxi/icons";
 
 import {
   useRouter,
@@ -38,10 +39,11 @@ import ProductForm from "@/features/commercant/components/ProductForm";
 
 import { COLORS, RADIUS, SHADOWS } from "@/lib/theme";
 
-const STORAGE_KEY = "proxi_products";
+const STORAGE_KEY = "proxi_products_v2";
 
 export default function ProductsScreen() {
   const router = useRouter();
+  const insets = useSafeAreaInsets();
 
   // Ouvrir directement le formulaire d'ajout depuis le Dashboard
   const { add } = useLocalSearchParams<{ add?: string }>();
@@ -331,7 +333,13 @@ export default function ProductsScreen() {
     <View style={styles.screen}>
       <ScrollView
         style={styles.container}
-        contentContainerStyle={styles.content}
+        contentContainerStyle={[
+          styles.content,
+          {
+            paddingTop: insets.top + 16,
+            paddingBottom: insets.bottom + 24,
+          },
+        ]}
         showsVerticalScrollIndicator={false}
       >
         {/* HEADER */}
@@ -632,7 +640,7 @@ export default function ProductsScreen() {
 
       {/* FORMULAIRE AJOUT / MODIFICATION */}
       {formVisible && (
-        <View style={styles.formContainer}>
+        <View style={[styles.formContainer, { paddingTop: insets.top + 16 }]}>
           <ProductForm
             initialProduct={selectedProduct}
             onSave={handleSave}
@@ -659,8 +667,8 @@ const styles = StyleSheet.create({
 
   content: {
     paddingHorizontal: 22,
-    paddingTop: 48,
-    paddingBottom: 30,
+    paddingTop: 16,
+    paddingBottom: 24,
   },
 
   loadingText: {
@@ -1158,6 +1166,6 @@ const styles = StyleSheet.create({
     elevation: 10,
     backgroundColor: COLORS.background.light,
     paddingHorizontal: 22,
-    paddingTop: 48,
+    paddingTop: 16,
   },
 });

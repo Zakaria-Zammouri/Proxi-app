@@ -6,7 +6,7 @@ import {
   Package,
   Check,
   X,
-} from "lucide-react-native";
+} from "@/components/proxi/icons";
 
 import { COLORS, RADIUS } from "@/lib/theme";
 

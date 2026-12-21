@@ -1,8 +1,12 @@
 
+import type { ComponentType } from "react";
+import type { ImageSourcePropType } from "react-native";
+import type { IconProps } from "@/components/proxi/icons";
+
 export type Category = {
   id: string;
   name: string;
-  emoji: string;
+  icon: ComponentType<IconProps>;
 };
 
 export type Store = {
@@ -15,7 +19,7 @@ export type Store = {
   distance: string;
   rating: number;
   deliveryTime: string;
-  emoji: string;
+  icon: ComponentType<IconProps>;
   color: string;
   isOpen: boolean;
   openingHours: string;
@@ -30,7 +34,7 @@ export type Product = {
   price: number;
   oldPrice?: number;
   category: string;
-  emoji: string;
+  image: ImageSourcePropType;
   color: string;
   description: string;
   isAvailable: boolean;
@@ -68,7 +72,7 @@ export type DemoOrder = {
   date: string;
   status: OrderStatus;
   total: number;
-  emoji: string;
+  icon: ComponentType<IconProps>;
   statusColor: string;
   statusTextColor: string;
 };

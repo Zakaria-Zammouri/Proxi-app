@@ -1,5 +1,6 @@
 import {
   Alert,
+  Image,
   Pressable,
   ScrollView,
   StyleSheet,
@@ -15,7 +16,7 @@ import {
   Plus,
   ShoppingBag,
   Trash2,
-} from "lucide-react-native";
+} from "@/components/proxi/icons";
 
 import { COLORS, RADIUS, SHADOWS, SPACING } from "@/lib/theme";
 import { PressableScale } from "@/components/proxi";
@@ -37,6 +38,7 @@ export default function CartScreen() {
   } = useCart();
 
   const store = stores.find((item) => item.id === storeId);
+  const StoreBadgeIcon = store?.icon;
 
   const handleClearCart = () => {
     Alert.alert(
@@ -142,7 +144,9 @@ export default function CartScreen() {
             <View
               style={[styles.storeIcon, { backgroundColor: store.color }]}
             >
-              <Text style={styles.storeEmoji}>{store.emoji}</Text>
+              {StoreBadgeIcon ? (
+                <StoreBadgeIcon size={26} color={COLORS.brand.primary} />
+              ) : null}
             </View>
 
             <View style={styles.storeInfo}>
@@ -179,7 +183,11 @@ export default function CartScreen() {
                         { backgroundColor: product.color },
                       ]}
                     >
-                      <Text style={styles.itemEmoji}>{product.emoji}</Text>
+                      <Image
+                        source={product.image}
+                        style={styles.itemPhoto}
+                        resizeMode="cover"
+                      />
                     </View>
 
                     <View style={styles.itemInfo}>
@@ -358,9 +366,6 @@ const styles = StyleSheet.create({
     alignItems: "center",
     justifyContent: "center",
   },
-  storeEmoji: {
-    fontSize: 26,
-  },
   storeInfo: {
     flex: 1,
     gap: 3,
@@ -413,9 +418,11 @@ const styles = StyleSheet.create({
     borderRadius: RADIUS.md,
     alignItems: "center",
     justifyContent: "center",
+    overflow: "hidden",
   },
-  itemEmoji: {
-    fontSize: 28,
+  itemPhoto: {
+    width: "100%",
+    height: "100%",
   },
   itemInfo: {
     flex: 1,

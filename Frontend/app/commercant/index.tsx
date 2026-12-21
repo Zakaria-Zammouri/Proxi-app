@@ -10,6 +10,7 @@ import {
 } from "react-native";
 
 import { useRouter, useFocusEffect } from "expo-router";
+import { useSafeAreaInsets } from "react-native-safe-area-context";
 
 import AsyncStorage from "@react-native-async-storage/async-storage";
 
@@ -24,7 +25,7 @@ import {
   TriangleAlert,
   ChevronRight,
   ArrowRight,
-} from "lucide-react-native";
+} from "@/components/proxi/icons";
 
 import {
   initialOrders,
@@ -56,6 +57,7 @@ const isPendingOrder = (status: Order["status"]) => {
 
 export default function CommercantDashboard() {
   const router = useRouter();
+  const insets = useSafeAreaInsets();
 
   const [orders, setOrders] = useState<Order[]>([]);
   const [products, setProducts] = useState<Product[]>([]);
@@ -220,7 +222,13 @@ export default function CommercantDashboard() {
   return (
     <ScrollView
       style={styles.screen}
-      contentContainerStyle={styles.content}
+      contentContainerStyle={[
+        styles.content,
+        {
+          paddingTop: insets.top + 16,
+          paddingBottom: insets.bottom + 24,
+        },
+      ]}
       showsVerticalScrollIndicator={false}
     >
       {/* HEADER */}
@@ -628,8 +636,8 @@ const styles = StyleSheet.create({
 
   content: {
     paddingHorizontal: 22,
-    paddingTop: 48,
-    paddingBottom: 30,
+    paddingTop: 16,
+    paddingBottom: 24,
   },
 
   // HEADER

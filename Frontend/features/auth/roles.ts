@@ -1,4 +1,4 @@
-import { Bike, ShoppingBag, Store } from "lucide-react-native";
+import { Bike, ShoppingBag, Store } from "@/components/proxi/icons";
 
 export type UserRole = "Client" | "Commerçant" | "Livreur";
 

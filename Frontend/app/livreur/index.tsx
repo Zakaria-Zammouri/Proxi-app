@@ -1,6 +1,7 @@
 import { useCallback, useState } from "react";
 import { Pressable, ScrollView, StyleSheet, Text, View } from "react-native";
 import { useFocusEffect, useRouter } from "expo-router";
+import { useSafeAreaInsets } from "react-native-safe-area-context";
 import {
   ArrowUpRight,
   Bike,
@@ -11,7 +12,7 @@ import {
   Power,
   Star,
   Wallet,
-} from "lucide-react-native";
+} from "@/components/proxi/icons";
 import { COLORS, RADIUS, SHADOWS, SPACING } from "@/lib/theme";
 import { getDeliveries } from "@/features/livreur/data/mockDeliveries";
 import { getDriverAvailability, setDriverAvailability } from "@/features/livreur/data/driverState";
@@ -20,6 +21,7 @@ import { ScreenTitle, SectionTitle, StatCard, StatusPill } from "@/features/livr
 
 export default function LivreurDashboard() {
   const router = useRouter();
+  const insets = useSafeAreaInsets();
   const [deliveries, setDeliveries] = useState<Delivery[]>(getDeliveries());
   const [available, setAvailable] = useState(getDriverAvailability());
 
@@ -42,7 +44,7 @@ export default function LivreurDashboard() {
   }
 
   return (
-    <ScrollView style={styles.screen} contentContainerStyle={styles.content} showsVerticalScrollIndicator={false}>
+    <ScrollView style={styles.screen} contentContainerStyle={[styles.content, { paddingTop: insets.top + SPACING.md, paddingBottom: insets.bottom + 32 }]} showsVerticalScrollIndicator={false}>
       <ScreenTitle
         eyebrow="Espace livreur"
         title="Bonjour, Mohamed 👋"
@@ -110,7 +112,7 @@ export default function LivreurDashboard() {
 
 const styles = StyleSheet.create({
   screen: { flex: 1, backgroundColor: COLORS.background.light },
-  content: { padding: SPACING.lg, paddingTop: SPACING.xl, paddingBottom: 48 },
+  content: { padding: SPACING.lg, paddingTop: SPACING.md, paddingBottom: 32 },
   profileButton: { width: 46, height: 46, borderRadius: 16, backgroundColor: COLORS.brand.primaryLight, alignItems: "center", justifyContent: "center" },
   availabilityCard: { flexDirection: "row", alignItems: "center", gap: 12, padding: SPACING.md, borderRadius: RADIUS.lg, backgroundColor: "#E8F4EC", marginBottom: SPACING.lg, borderWidth: 1, borderColor: "#D3E9DA" },
   availabilityOff: { backgroundColor: "#FCEEEE", borderColor: "#F3D5D5" },

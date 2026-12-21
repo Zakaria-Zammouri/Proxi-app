@@ -8,7 +8,7 @@ import {
   ScrollView,
 } from "react-native";
 
-import { Wallet, Check } from "lucide-react-native";
+import { Wallet, Check } from "@/components/proxi/icons";
 
 import type { Order } from "@/features/commercant/data/ordersData";
 

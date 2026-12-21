@@ -1,15 +1,18 @@
 
 import { Tabs } from "expo-router";
+import { useSafeAreaInsets } from "react-native-safe-area-context";
 import {
   Home,
   Compass,
   Heart,
   ClipboardList,
   UserRound,
-} from "lucide-react-native";
+} from "@/components/proxi/icons";
 import { COLORS } from "@/lib/theme";
 
 export default function ClientLayout() {
+  const insets = useSafeAreaInsets();
+
   return (
     <Tabs
       screenOptions={{
@@ -17,9 +20,9 @@ export default function ClientLayout() {
         tabBarActiveTintColor: COLORS.brand.primary,
         tabBarInactiveTintColor: COLORS.text.secondary,
         tabBarStyle: {
-          height: 66,
+          height: 60 + insets.bottom,
           paddingTop: 8,
-          paddingBottom: 8,
+          paddingBottom: 8 + insets.bottom,
           backgroundColor: COLORS.surface.light,
           borderTopColor: COLORS.border.light,
           borderTopWidth: 1,

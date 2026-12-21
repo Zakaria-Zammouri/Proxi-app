@@ -1,6 +1,7 @@
 import { useState } from "react";
 import {
   Alert,
+  Image,
   Pressable,
   ScrollView,
   StyleSheet,
@@ -18,7 +19,7 @@ import {
   MapPin,
   Plus,
   ShoppingBag,
-} from "lucide-react-native";
+} from "@/components/proxi/icons";
 
 import { COLORS, RADIUS, SHADOWS, SPACING } from "@/lib/theme";
 import { PressableScale } from "@/components/proxi";
@@ -81,6 +82,7 @@ export default function CheckoutScreen() {
   const [placedOrder, setPlacedOrder] = useState<Order | null>(null);
 
   const store = stores.find((item) => item.id === storeId);
+  const StoreBadgeIcon = store?.icon;
   const selectedAddress = addresses.find(
     (address) => address.id === selectedAddressId
   );
@@ -490,9 +492,9 @@ export default function CheckoutScreen() {
                     { backgroundColor: store.color },
                   ]}
                 >
-                  <Text style={styles.summaryStoreEmoji}>
-                    {store.emoji}
-                  </Text>
+                  {StoreBadgeIcon ? (
+                    <StoreBadgeIcon size={22} color={COLORS.brand.primary} />
+                  ) : null}
                 </View>
                 <View style={styles.summaryStoreInfo}>
                   <Text style={styles.summaryStoreLabel}>
@@ -510,6 +512,11 @@ export default function CheckoutScreen() {
             <View style={styles.summaryItems}>
               {items.map(({ product, quantity }) => (
                 <View key={product.id} style={styles.summaryItemRow}>
+                  <Image
+                    source={product.image}
+                    style={styles.summaryItemImage}
+                    resizeMode="cover"
+                  />
                   <Text numberOfLines={1} style={styles.summaryItemName}>
                     {quantity} × {product.name}
                   </Text>
@@ -814,9 +821,6 @@ const styles = StyleSheet.create({
     alignItems: "center",
     justifyContent: "center",
   },
-  summaryStoreEmoji: {
-    fontSize: 22,
-  },
   summaryStoreInfo: {
     flex: 1,
     gap: 2,
@@ -845,6 +849,11 @@ const styles = StyleSheet.create({
     alignItems: "center",
     justifyContent: "space-between",
     gap: SPACING.sm,
+  },
+  summaryItemImage: {
+    width: 28,
+    height: 28,
+    borderRadius: 8,
   },
   summaryItemName: {
     flex: 1,

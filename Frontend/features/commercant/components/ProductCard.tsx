@@ -6,7 +6,7 @@ import {
   Pressable,
 } from "react-native";
 
-import { Package, TriangleAlert, Minus, Plus } from "lucide-react-native";
+import { Package, TriangleAlert, Minus, Plus } from "@/components/proxi/icons";
 
 import type { Product } from "@/features/commercant/data/productsData";
 
@@ -35,7 +35,7 @@ export default function ProductCard({
       <View style={styles.productHeader}>
         {product.image ? (
           <Image
-            source={{ uri: product.image }}
+            source={product.image}
             style={styles.image}
             resizeMode="cover"
           />

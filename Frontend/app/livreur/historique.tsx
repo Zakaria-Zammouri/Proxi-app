@@ -1,7 +1,8 @@
 import { useCallback, useMemo, useState } from "react";
 import { Pressable, ScrollView, StyleSheet, Text, View } from "react-native";
 import { useFocusEffect, useRouter } from "expo-router";
-import { CheckCircle2, ChevronRight, Clock3, XCircle } from "lucide-react-native";
+import { useSafeAreaInsets } from "react-native-safe-area-context";
+import { CheckCircle2, ChevronRight, Clock3, XCircle } from "@/components/proxi/icons";
 import { COLORS, RADIUS, SPACING } from "@/lib/theme";
 import { getDeliveries } from "@/features/livreur/data/mockDeliveries";
 import type { Delivery } from "@/features/livreur/types/deliveries";
@@ -10,6 +11,7 @@ import { EmptyState, ScreenTitle, StatusPill } from "@/features/livreur/componen
 type HistoryFilter = "all" | "delivered" | "cancelled";
 export default function HistoryScreen() {
   const router = useRouter();
+  const insets = useSafeAreaInsets();
   const [deliveries, setDeliveries] = useState<Delivery[]>(getDeliveries());
   const [filter, setFilter] = useState<HistoryFilter>("all");
   useFocusEffect(useCallback(() => { setDeliveries(getDeliveries()); }, []));
@@ -23,7 +25,7 @@ export default function HistoryScreen() {
   const cancelled = deliveries.filter((item) => item.status === "cancelled").length;
 
   return (
-    <ScrollView style={styles.screen} contentContainerStyle={styles.content}>
+    <ScrollView style={styles.screen} contentContainerStyle={[styles.content, { paddingTop: insets.top + SPACING.md, paddingBottom: insets.bottom + 32 }]}>
       <ScreenTitle eyebrow="Vos activités" title="Historique" subtitle="Retrouvez les livraisons terminées et annulées." />
       <View style={styles.summaryRow}>
         <View style={styles.summaryCard}><View style={styles.summaryIcon}><CheckCircle2 size={18} color={COLORS.status.success} /></View><Text style={styles.summaryNumber}>{completed}</Text><Text style={styles.summaryLabel}>Terminées</Text></View>
@@ -52,7 +54,7 @@ function HistoryRow({ delivery, onPress }: { delivery: Delivery; onPress: () => 
 
 const styles = StyleSheet.create({
   screen: { flex: 1, backgroundColor: COLORS.background.light },
-  content: { padding: SPACING.lg, paddingTop: SPACING.xl, paddingBottom: 48 },
+  content: { padding: SPACING.lg, paddingTop: SPACING.md, paddingBottom: 32 },
   summaryRow: { flexDirection: "row", gap: SPACING.md, marginBottom: SPACING.xl },
   summaryCard: { flex: 1, backgroundColor: COLORS.surface.light, borderRadius: RADIUS.lg, padding: SPACING.md },
   summaryIcon: { width: 35, height: 35, borderRadius: 12, backgroundColor: "#E7F4EB", alignItems: "center", justifyContent: "center", marginBottom: 9 },
